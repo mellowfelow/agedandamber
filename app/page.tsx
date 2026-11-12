@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { preload } from 'react-dom';
-import { PRODUCTS } from '@/src/data/products';
+import { PRODUCTS, CATEGORIES } from '@/src/data/products';
 import { BLOG_POSTS } from '@/src/data/blog';
 import { FAQ_ITEMS } from '@/src/data/faq';
 import { HomeView } from '@/src/views/HomeView';
@@ -28,7 +28,29 @@ export default function HomePage() {
   // the homepage's hydration payload for no reason, ballooning it to 1.8MB
   // of HTML and triggering an "HTML size is too long" flag in Bing
   // Webmaster Tools' URL inspection.
-  const featuredProducts = PRODUCTS.filter((p) => p.featured).slice(0, 8);
+  //
+  // One per category, in CATEGORIES order, instead of a blind slice(0, 8) —
+  // the old version always resolved to 8 bourbon-whiskey products (every
+  // `featured: true` flag in all 20 other categories was dead weight,
+  // because bourbon-whiskey is the first category block in products.ts).
+  // That meant the homepage — the single highest-authority page on the
+  // site — sent zero internal-link equity to rum, gin, vodka, cognac, wine,
+  // champagne, beer, cider, tequila/mezcal, scotch, Irish, Japanese whisky,
+  // liqueurs, or bar essentials, which lines up with GSC/BWMT showing
+  // almost all real ranking signal concentrated on bourbon + one tequila
+  // brand (Nov 2026 audit). Spreading the grid across categories gives the
+  // other 20 a real shot at the same homepage link weight bourbon always had.
+  const FEATURED_SLOTS = 8;
+  // Evenly spaced indices across all 21 categories (not just the first 8)
+  // so the grid reaches rum, cognac, wine, champagne, beer, cider, and the
+  // non-alcoholic categories too — not only the whiskey/vodka/tequila/gin
+  // cluster that happens to lead CATEGORIES' own definition order.
+  const categoryPicks = Array.from({ length: FEATURED_SLOTS }, (_, i) =>
+    CATEGORIES[Math.floor((i * CATEGORIES.length) / FEATURED_SLOTS)]
+  );
+  const featuredProducts = categoryPicks
+    .map((cat) => PRODUCTS.find((p) => p.category === cat.slug && p.featured))
+    .filter((p): p is (typeof PRODUCTS)[number] => Boolean(p));
 
   // Same reasoning for the "Journal" strip: hand HomeView only the 3 cards
   // it renders, slimmed, instead of letting it import the ~970 KB
