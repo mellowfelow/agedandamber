@@ -26,16 +26,32 @@ const CATEGORY_TO_SHOP_SLUG: Record<string, string> = {
   'Beer Education': 'beer',
   'Bar Essentials Education': 'bar-essentials',
   'Cask Craft': 'bourbon-whiskey',
+  // Single-post buckets (confirmed by content/tags, both Bourbon-tagged):
+  // the one Distillery Insights post is about barrel selection/blending,
+  // the one Spirits Guide post is about cask-strength vs. bottled-in-bond.
+  'Distillery Insights': 'bourbon-whiskey',
+  'Spirits Guide': 'bourbon-whiskey',
 };
 
-// Non-Alcoholic Education, Cocktail Guide, Spirits Guide, and Distillery
-// Insights span multiple shop categories, so resolve them from the post's
-// own tags instead of a single fixed mapping.
+// Non-Alcoholic Education spans multiple shop categories, so resolve it
+// from the post's own tags instead of a single fixed mapping.
 const NA_TAG_SLUG_RULES: [RegExp, string][] = [
   [/champagne|sparkling/i, 'na-champagne-sparkling'],
   [/wine/i, 'na-wine'],
   [/beer|cider/i, 'na-beer-cider'],
   [/rtd|cocktail|mocktail/i, 'na-rtd-cocktails'],
+];
+
+// Cocktail Guide is genuinely multi-spirit (confirmed against all 9 posts'
+// titles: whiskey, tequila, rum, non-alcoholic, and one general home-bar
+// post) — every one of them was previously falling through to the generic
+// 'all' -> /shop/ link instead of its actual base spirit's category page.
+const COCKTAIL_GUIDE_TAG_SLUG_RULES: [RegExp, string][] = [
+  [/non-alcoholic|mocktail/i, 'na-rtd-cocktails'],
+  [/whiskey|whisky|bourbon|rye|old fashioned/i, 'bourbon-whiskey'],
+  [/tequila|margarita/i, 'tequila-mezcal'],
+  [/rum/i, 'aged-dark-rum'],
+  [/home bar/i, 'bar-essentials'],
 ];
 
 export function getShopSlugForPost(post: BlogPost): string {
@@ -45,6 +61,14 @@ export function getShopSlugForPost(post: BlogPost): string {
       if (pattern.test(haystack)) return slug;
     }
     return 'na-spirits';
+  }
+
+  if (post.category === 'Cocktail Guide') {
+    const haystack = [post.title, post.excerpt, ...post.tags].join(' ');
+    for (const [pattern, slug] of COCKTAIL_GUIDE_TAG_SLUG_RULES) {
+      if (pattern.test(haystack)) return slug;
+    }
+    return 'rtd-liqueurs';
   }
 
   return CATEGORY_TO_SHOP_SLUG[post.category] || 'all';
