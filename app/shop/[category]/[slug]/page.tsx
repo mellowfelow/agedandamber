@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { preload } from 'react-dom';
 import { notFound } from 'next/navigation';
 import { PRODUCTS, CATEGORIES } from '@/src/data/products';
 import { SUBCATEGORY_HUBS } from '@/src/data/subcategoryHubs';
@@ -155,6 +156,14 @@ export default async function ProductPage({ params }: Props) {
   // retailer. Derived from the matching brand hub (e.g. "Buffalo Trace"),
   // undefined when none matches — see src/utils/hubs.ts.
   const brandName = productBrandName(product, BRAND_HUBS);
+
+  // Same LCP-preload fix as the homepage (Nov 2026 PageSpeed audit: product
+  // pages measured 3.5s LCP against the <2.5s target, flagged as a resource
+  // discovery delay, not a layout/CLS issue) — the primary product photo is
+  // this page's LCP element.
+  if (product.images?.[0]) {
+    preload(product.images[0], { as: 'image', fetchPriority: 'high' });
+  }
 
   return (
     <>

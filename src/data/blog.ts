@@ -28,7 +28,7 @@ When you sip a sherry-finished single malt or a port-wood-finished bourbon from 
     date: 'August 2, 2026',
     isoDate: '2026-08-02',
     readTime: '6 min read',
-    image: 'https://images.unsplash.com/photo-1527281400683-1aae777175f8?auto=format&fit=crop&q=80&w=800',
+    image: '/images/categories/bourbon-whiskey.webp',
     tags: ['Whiskey Education', 'Cask Finish', 'Oak Aging', 'Bourbon'],
   },
   {
@@ -57,7 +57,7 @@ Many of the bottlings we carry are released at barrel or cask strength — often
     date: 'July 18, 2026',
     isoDate: '2026-07-18',
     readTime: '5 min read',
-    image: 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=800',
+    image: '/images/categories/bourbon-whiskey.webp',
     tags: ['Small Batch', 'Distilling', 'Tasting Guide', 'Napa Valley'],
   },
   {
@@ -90,7 +90,7 @@ At Aged & Amber, we respect both traditions, offering cask-strength single barre
     date: 'June 29, 2026',
     isoDate: '2026-06-29',
     readTime: '4 min read',
-    image: 'https://images.unsplash.com/photo-1569529465841-dfecdab7503b?auto=format&fit=crop&q=80&w=800',
+    image: '/images/categories/bourbon-whiskey.webp',
     tags: ['High Proof', 'Cask Strength', 'Spirits Guide', 'Bourbon'],
   },
   {

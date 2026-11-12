@@ -205,6 +205,12 @@ export const JsonLd: React.FC<JsonLdProps> = ({ type, data }) => {
       },
     };
   } else if (type === 'article' && data) {
+    // `isoDate` is stored as a bare 'YYYY-MM-DD' — Google's Rich Results
+    // Test flags that as "Invalid datetime value" / "missing a timezone"
+    // for datePublished/dateModified (confirmed live, Nov 2026). Schema.org
+    // dates should be full ISO 8601 with an explicit offset; fix it here at
+    // the point of emission rather than touching all 268 blog entries.
+    const isoDateTime = data.isoDate ? `${data.isoDate}T00:00:00+00:00` : undefined;
     schemaData = {
       '@context': 'https://schema.org',
       '@type': 'Article',
@@ -217,8 +223,8 @@ export const JsonLd: React.FC<JsonLdProps> = ({ type, data }) => {
         name: SITE.name,
         logo: { '@type': 'ImageObject', url: `https://${SITE.domain}/images/brand/logo-512.png`, width: 512, height: 512 },
       },
-      datePublished: data.isoDate,
-      dateModified: data.isoDate,
+      datePublished: isoDateTime,
+      dateModified: isoDateTime,
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': `https://${SITE.domain}/blog/${data.slug}/`,

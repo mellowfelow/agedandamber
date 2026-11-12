@@ -146,6 +146,19 @@ const nextConfig = {
         permanent: true,
       },
       {
+        // Kavalan is Taiwanese, not Japanese — the brand hub and product were
+        // recategorized from japanese-whisky to other-whiskey, but the old
+        // URLs were left as dead ends. GSC flagged both as live 404s (Nov 2026).
+        source: '/shop/japanese-whisky/kavalan',
+        destination: '/shop/other-whiskey/kavalan/',
+        permanent: true,
+      },
+      {
+        source: '/shop/japanese-whisky/kavalan-classic-single-malt-whisky',
+        destination: '/shop/other-whiskey/kavalan-classic-single-malt-whisky/',
+        permanent: true,
+      },
+      {
         source: '/shop/bourbon-whiskey/bookers-bourbon',
         destination: '/shop/bourbon-whiskey/bookers-small-batch-bourbon/',
         permanent: true,

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { preload } from 'react-dom';
 import { PRODUCTS } from '@/src/data/products';
 import { BLOG_POSTS } from '@/src/data/blog';
 import { FAQ_ITEMS } from '@/src/data/faq';
@@ -41,6 +42,14 @@ export default function HomePage() {
     author: p.author,
     readTime: p.readTime,
   }));
+
+  // Explicit resource hint for the LCP element (hero slide 1's background
+  // image). `next/image`'s `priority` prop already renders eagerly, but
+  // PageSpeed Insights' "LCP request discovery" audit flagged it as not
+  // discoverable early enough (confirmed live, Nov 2026: LCP 4.1s vs the
+  // <2.5s target) — this pushes the preload into <head> before the rest of
+  // the page's CSS/JS is parsed.
+  preload('/images/hero/hero-1.webp', { as: 'image', fetchPriority: 'high' });
 
   return (
     <>
