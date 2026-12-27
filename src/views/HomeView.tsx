@@ -248,7 +248,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
             <div className="flex items-center justify-center gap-2">
               <Award className="w-4 h-4 text-[#D4AF37]" />
-              <span>100% Non-Chill Filtered</span>
+              <span>Curated Allocated Selections</span>
             </div>
           </div>
         </div>

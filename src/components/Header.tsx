@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { Search, ShoppingBag, Menu, X, ChevronDown, ShieldCheck, Coins, PhoneCall } from 'lucide-react';
@@ -16,6 +16,7 @@ export const Header: React.FC = () => {
   const { cartCount, setCartDrawerOpen, searchQuery, setSearchQuery } = useAppState();
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const mobileMenuRef = useRef<HTMLDivElement>(null);
   const [searchOpen, setSearchOpen] = useState(false);
   const [announcementIdx, setAnnouncementIdx] = useState(0);
   const [shopDropdownOpen, setShopDropdownOpen] = useState(false);
@@ -33,6 +34,24 @@ export const Header: React.FC = () => {
     }, 4500);
     return () => clearInterval(interval);
   }, [announcements.length]);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const el = mobileMenuRef.current;
+    if (!el) return;
+    const focusable = el.querySelectorAll<HTMLElement>('a,button,[tabindex]:not([tabindex="-1"])');
+    if (focusable.length) focusable[0].focus();
+    const trap = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') { setMobileMenuOpen(false); return; }
+      if (e.key !== 'Tab' || !focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    };
+    document.addEventListener('keydown', trap);
+    return () => document.removeEventListener('keydown', trap);
+  }, [mobileMenuOpen]);
 
   const closeMenus = () => {
     setMobileMenuOpen(false);
@@ -64,10 +83,10 @@ export const Header: React.FC = () => {
   return (
     <header className="sticky top-0 z-40 bg-[#140D08]/95 border-b border-[#D4AF37]/20 backdrop-blur-md text-amber-50">
       {/* Announcement Bar */}
-      <div className="bg-[#2C1A0E] text-amber-200/90 text-xs py-2 px-4 border-b border-amber-900/30 overflow-hidden">
+      <div className="bg-[#2C1A0E] text-amber-200/90 text-xs py-2 px-4 border-b border-amber-900/30 overflow-hidden" role="status" aria-live="polite" aria-atomic="true">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
           <div className="flex items-center gap-2 font-medium mx-auto md:mx-0">
-            <Coins className="w-3.5 h-3.5 text-[#D4AF37]" />
+            <Coins className="w-3.5 h-3.5 text-[#D4AF37]" aria-hidden="true" />
             <span className="transition-all">
               {announcements[announcementIdx]}
             </span>
@@ -268,7 +287,7 @@ export const Header: React.FC = () => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#160E08] border-b border-[#D4AF37]/30 p-6 space-y-4 animate-fade-in max-h-[85vh] overflow-y-auto">
+        <div ref={mobileMenuRef} role="dialog" aria-modal="true" aria-label="Navigation menu" className="lg:hidden bg-[#160E08] border-b border-[#D4AF37]/30 p-6 space-y-4 animate-fade-in max-h-[85vh] overflow-y-auto">
           <div className="grid grid-cols-1 gap-3">
             <Link
               href={getRouteUrl.home()}

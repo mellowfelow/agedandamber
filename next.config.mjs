@@ -7,7 +7,7 @@
 // used as a broken-image fallback.
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://embed.tawk.to https://*.tawk.to https://cdn.jsdelivr.net",
+  "script-src 'self' 'unsafe-inline' https://embed.tawk.to https://*.tawk.to https://cdn.jsdelivr.net",
   "style-src 'self' 'unsafe-inline' https://*.tawk.to https://fonts.googleapis.com",
   "img-src 'self' data: blob: https://images.unsplash.com https://*.tawk.to https://*.amazonaws.com",
   "font-src 'self' data: https://*.tawk.to https://fonts.gstatic.com",

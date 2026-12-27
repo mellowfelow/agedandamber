@@ -116,7 +116,10 @@ export const JsonLd: React.FC<JsonLdProps> = ({ type, data }) => {
           publisher: { '@id': `https://${SITE.domain}/#organization` },
           potentialAction: {
             '@type': 'SearchAction',
-            target: `https://${SITE.domain}/shop/?q={search_term_string}`,
+            target: {
+              '@type': 'EntryPoint',
+              urlTemplate: `https://${SITE.domain}/shop/?q={search_term_string}`,
+            },
             'query-input': 'required name=search_term_string',
           },
         },
@@ -211,6 +214,7 @@ export const JsonLd: React.FC<JsonLdProps> = ({ type, data }) => {
     // dates should be full ISO 8601 with an explicit offset; fix it here at
     // the point of emission rather than touching all 268 blog entries.
     const isoDateTime = data.isoDate ? `${data.isoDate}T00:00:00+00:00` : undefined;
+    const isoModified = data.isoDateModified ? `${data.isoDateModified}T00:00:00+00:00` : isoDateTime;
     schemaData = {
       '@context': 'https://schema.org',
       '@type': 'Article',
@@ -224,7 +228,8 @@ export const JsonLd: React.FC<JsonLdProps> = ({ type, data }) => {
         logo: { '@type': 'ImageObject', url: `https://${SITE.domain}/images/brand/logo-512.png`, width: 512, height: 512 },
       },
       datePublished: isoDateTime,
-      dateModified: isoDateTime,
+      dateModified: isoModified,
+      ...(data.readTime ? { timeRequired: `PT${parseInt(data.readTime) || 5}M` } : {}),
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': `https://${SITE.domain}/blog/${data.slug}/`,

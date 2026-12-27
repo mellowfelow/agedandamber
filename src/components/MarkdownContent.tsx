@@ -1,12 +1,26 @@
 import React from 'react';
 
 function renderInline(text: string, keyPrefix: string): React.ReactNode[] {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
-  return parts.map((part, i) => {
-    if (part.startsWith('**') && part.endsWith('**')) {
-      return <strong key={`${keyPrefix}-${i}`}>{part.slice(2, -2)}</strong>;
+  const tokens = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
+  return tokens.map((token, i) => {
+    if (token.startsWith('**') && token.endsWith('**')) {
+      return <strong key={`${keyPrefix}-${i}`}>{token.slice(2, -2)}</strong>;
     }
-    return <React.Fragment key={`${keyPrefix}-${i}`}>{part}</React.Fragment>;
+    const linkMatch = token.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (linkMatch) {
+      const isInternal = linkMatch[2].startsWith('/');
+      return (
+        <a
+          key={`${keyPrefix}-${i}`}
+          href={linkMatch[2]}
+          className="text-[#D4AF37] hover:text-amber-200 underline underline-offset-2"
+          {...(isInternal ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
+        >
+          {linkMatch[1]}
+        </a>
+      );
+    }
+    return <React.Fragment key={`${keyPrefix}-${i}`}>{token}</React.Fragment>;
   });
 }
 

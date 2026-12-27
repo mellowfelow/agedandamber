@@ -86,7 +86,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogPages: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => ({
     url: `${BASE}/blog/${post.slug}/`,
-    lastModified: post.isoDate ? new Date(post.isoDate) : undefined,
+    lastModified: (post.isoDateModified || post.isoDate) ? new Date(post.isoDateModified || post.isoDate) : undefined,
     changeFrequency: 'monthly',
     priority: 0.6,
     images: post.image ? [xmlEscape(absoluteImage(post.image))] : undefined,

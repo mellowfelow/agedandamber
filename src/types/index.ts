@@ -80,6 +80,7 @@ export interface BlogPost {
   category: string;
   date: string;
   isoDate: string;
+  isoDateModified?: string;
   readTime: string;
   image: string;
   tags: string[];
