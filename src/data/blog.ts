@@ -8802,88 +8802,6 @@ Stock simple syrup and demerara syrup for 90% of your cocktail needs. Add honey 
     ],
   },
   {
-    slug: 'what-is-a-pilsner',
-    title: "What Is a Pilsner? The World's Most Popular Beer Style",
-    excerpt: "What is a pilsner? The history, brewing process, flavor profile, and sub-styles of the world's most widely consumed beer — from Bohemian to German to American.",
-    content: `
-If you've ever drunk a [beer](/shop/beer/), there's a strong chance your first one was a pilsner — or at least something descended from one. Pilsner is, by an enormous margin, the most consumed beer style on the planet. Budweiser, Heineken, Stella Artois, Pilsner Urquell, and virtually every mainstream "lager" you've ever encountered trace their DNA back to a single brewery in a single Czech town in 1842.
-
-## The Origin Story
-
-Before 1842, most beers were dark, cloudy, and inconsistent. Brewing was an imprecise art, and the ales and wheat beers common across Europe varied wildly from batch to batch. In the Bohemian city of Plzeň (Pilsen), frustrated citizens who were tired of bad beer pooled resources to build a new civic brewery and hired a Bavarian brewer named Josef Groll to run it.
-
-Groll combined three things that had never come together before in one beer:
-
-- **Pale malt** — a Bohemian innovation that produced a much lighter-colored grain than the dark malts common elsewhere
-- **Saaz hops** — noble hops grown in Bohemia, known for their delicate, spicy, floral aroma
-- **Bavarian lagering technique** — cold-fermented and cold-stored (lagered) using bottom-fermenting yeast, producing a cleaner, crisper beer than the warm-fermented ales of the era
-
-The result was something nobody had seen before: a crystal-clear, golden, refreshing beer with a clean bitterness and a bright hop aroma. It was an immediate sensation. Within years, breweries across Europe were copying the style. Within decades, it had conquered the world.
-
-## What Makes a Pilsner a Pilsner
-
-Pilsner is a type of lager — meaning it's brewed with bottom-fermenting yeast at cold temperatures, then stored (lagered) at near-freezing temperatures for weeks before packaging. This cold process produces a cleaner, crisper flavor profile than ales, which ferment warmer and faster.
-
-Beyond the lager base, pilsner is defined by:
-
-- **Pale color** — golden to light straw, almost always brilliantly clear
-- **Prominent hop bitterness** — more assertive than most lagers, balanced against light malt sweetness
-- **Noble hop aroma** — spicy, floral, herbal, never aggressively fruity or resinous like American hops
-- **Dry finish** — crisp and clean, without lingering sweetness
-- **Moderate alcohol** — typically 4-5.5% ABV
-
-## The Two Major Sub-Styles
-
-### Bohemian (Czech) Pilsner
-
-The original. Bohemian pilsner tends to be slightly fuller-bodied with a richer malt character, a softer bitterness, and a more pronounced Saaz hop aroma. The water in Plzeň is exceptionally soft, which contributes to the style's rounded, smooth character. Pilsner Urquell remains the benchmark.
-
-**Flavor profile:** golden, bready malt sweetness, floral Saaz hop aroma, moderate bitterness that builds across the palate, clean but not bone-dry finish.
-
-### German Pilsner (Pils)
-
-German brewers adopted the Czech style and made it their own — typically drier, crisper, and more aggressively bitter than the Bohemian original. German pils uses harder water and tends to emphasize hop bitterness over malt sweetness. Bitburger, Warsteiner, and Jever are classic examples.
-
-**Flavor profile:** very pale, more assertive bitterness, drier and crisper than Czech pilsner, spicy/herbal hop character, snappy finish.
-
-## American Pilsner: A Different Animal
-
-What most Americans know as "pilsner" — Budweiser, Miller, Coors — is a heavily adapted version that uses adjunct grains (rice or corn) alongside barley to produce a lighter-bodied, milder, less hoppy beer than either the Czech or German original. These are technically American adjunct lagers rather than true pilsners, though the lineage is real. Craft breweries have more recently revived authentic pilsner brewing in the US, producing Czech and German-style pilsners that taste much closer to the European originals.
-
-## Italian Pilsner: The Modern Twist
-
-A recent development worth knowing: Italian brewers started dry-hopping traditional pilsners — a technique borrowed from the IPA world — adding an extra layer of hop aroma without changing the core style's clean, lager character. The result is a crisper, more aromatic pilsner that's become a favorite in craft beer circles worldwide.
-
-## Why Pilsner Is Actually Hard to Brew Well
-
-Despite being the simplest-tasting beer style, pilsner is considered one of the hardest to brew at a high level. The clean, transparent character means there's nowhere to hide flaws. Any off-flavor from fermentation, contamination, or ingredient handling that would disappear into a hop-heavy IPA or a roasty stout stands out immediately in a pilsner. This is why brewers often say that pilsner is the ultimate test of a brewery's technical skill.
-
-## How to Drink It
-
-Pilsner is best served cold — 38-45°F (3-7°C) — in a tall, narrow glass (a pilsner glass or flute) that showcases its clarity and helps maintain the head. It's a beer built for refreshment: before dinner, alongside lighter foods, on a warm afternoon, or simply when you want something clean and uncomplicated that's genuinely well-made.
-
-## Food Pairing
-
-Pilsner's combination of light body, hop bitterness, and carbonation makes it one of the most versatile food beers:
-
-- **Classic pairings:** grilled sausages, schnitzel, pretzels, fish and chips
-- **Surprising pairings:** sushi, Thai salads, Mexican street food — the crisp bitterness cuts through rich and spicy dishes
-- **Universal pairing:** pizza. Pilsner and pizza is one of those combinations that just works, every time.
-    `,
-    author: 'The Aged & Amber Spirits Team',
-    category: 'Beer Education',
-    date: 'December 4, 2026',
-    isoDate: '2026-12-04',
-    readTime: '8 min read',
-    image: '/images/categories/beer.webp',
-    tags: ['Beer', 'Pilsner', 'Lager', 'Beer Styles', 'Beer Education'],
-    faqs: [
-      { question: 'Is a pilsner the same as a lager?', answer: "A pilsner is a type of lager, but not all lagers are pilsners. 'Lager' refers to any beer brewed with bottom-fermenting yeast at cold temperatures. Pilsner is a specific lager style defined by its pale color, prominent hop bitterness, noble hop aroma, and dry finish." },
-      { question: 'What is the difference between Czech and German pilsner?', answer: 'Czech (Bohemian) pilsner tends to be slightly fuller-bodied with a richer malt character, softer bitterness, and pronounced Saaz hop aroma. German pilsner is typically drier, crisper, and more aggressively bitter, emphasizing hops over malt.' },
-      { question: 'Why does American pilsner taste different from European pilsner?', answer: 'Most mainstream American "pilsners" (Budweiser, Miller, Coors) use adjunct grains like rice or corn alongside barley, producing a lighter, milder, less hoppy beer than authentic Czech or German pilsners. American craft breweries have revived true European-style pilsner brewing in recent years.' },
-    ],
-  },
-  {
     slug: 'lager-vs-ale',
     title: 'Lager vs Ale: The Two Families of Beer Explained',
     excerpt: 'Lager vs ale: the fundamental difference in yeast, fermentation temperature, and flavor that divides all beer into two families.',
@@ -8944,56 +8862,6 @@ Understanding the lager/ale divide helps you predict what you'll enjoy. If you l
     faqs: [
       { question: 'What is the main difference between lager and ale?', answer: 'The yeast. Ales use top-fermenting yeast that works at warmer temperatures and produces fruity, spicy flavor compounds. Lagers use bottom-fermenting yeast at colder temperatures, producing a cleaner, crisper beer. Everything else — color, strength, bitterness — varies independently.' },
       { question: 'Are IPAs lagers or ales?', answer: 'IPAs (India Pale Ales) are ales — they use warm-fermenting ale yeast. The "ale" is right in the name. However, some modern craft breweries do produce "India Pale Lagers" (IPLs) that use lager yeast with IPA-level hopping.' },
-    ],
-  },
-  {
-    slug: 'what-is-amaretto',
-    title: "What Is Amaretto? Italy's Almond Liqueur Explained",
-    excerpt: "What is amaretto? The Italian almond liqueur's real ingredients, how it's made, classic cocktails, and what separates quality amaretto from cheap imitations.",
-    content: `
-Amaretto is one of those bottles that sits on nearly every back bar in the world, poured into dozens of classic and modern cocktails, yet most drinkers couldn't tell you what it's actually made from — and the answer surprises almost everyone.
-
-## What Amaretto Actually Is
-
-Amaretto is an Italian [liqueur](/shop/rtd-liqueurs/) with a sweet, almond-like flavor. The surprise: most traditional amaretto is made from apricot pits (specifically the kernels inside them), not almonds. Apricot kernels contain the same compound — benzaldehyde — that gives almonds their characteristic flavor, but in a more intense, nuanced form. Some producers use almonds, some use a blend of almonds and apricot kernels, and a few use bitter almonds specifically. The common thread is that distinctively warm, nutty, marzipan-like sweetness.
-
-## How It's Made
-
-The basic process involves steeping crushed apricot kernels or almonds (or both) in a base spirit, then sweetening the infusion with sugar syrup and sometimes adding caramel for color. Quality amaretto balances the nut/kernel flavor with enough sweetness to make it sippable, without becoming cloying. Cheap versions lean heavily on artificial flavoring and excessive sugar.
-
-## The Big Two: Disaronno and Lazzaroni
-
-**Disaronno** is the world's best-selling amaretto. It uses apricot kernel oil and is technically not made from almonds at all — the brand prominently labels itself "Disaronno Originale" rather than "amaretto." It's smooth, moderately sweet, and consistent.
-
-**Lazzaroni Amaretto di Saronno** claims the longest heritage, dating to 1851, and uses an infusion of apricot kernels with a recipe the family says traces back to the 18th century.
-
-Both are solid, but craft and artisan amaretto producers have emerged in recent years offering drier, more complex versions that showcase the kernel flavor without drowning it in sugar.
-
-## Classic Amaretto Cocktails
-
-- **Amaretto Sour** — amaretto, lemon juice, simple syrup, optionally with [bourbon](/shop/bourbon-whiskey/) added (the bourbon version is significantly better)
-- **Godfather** — Scotch and amaretto, stirred, on the rocks
-- **French Connection** — [cognac](/shop/cognac-brandy/) and amaretto, stirred, on the rocks
-- **Toasted Almond** — amaretto, coffee liqueur, cream
-
-## Beyond Cocktails
-
-Amaretto is also widely used in cooking and baking — soaking cakes, flavoring tiramisu, adding to coffee, and drizzling over ice cream. Its versatility in the kitchen is one reason it became a household staple in Italy long before it became a bar essential worldwide.
-
-## How to Choose
-
-If you're buying your first bottle, Disaronno is the reliable default — widely available, consistent, and versatile. If you want to explore further, look for artisan Italian producers who emphasize real apricot kernel infusion over artificial flavoring. The difference in complexity is immediately noticeable.
-    `,
-    author: 'The Aged & Amber Spirits Team',
-    category: 'Liqueur Education',
-    date: 'December 10, 2026',
-    isoDate: '2026-12-10',
-    readTime: '4 min read',
-    image: '/images/categories/rtd-liqueurs.webp',
-    tags: ['Liqueur', 'Amaretto', 'Italian Spirits', 'Cocktail Ingredients'],
-    faqs: [
-      { question: 'Is amaretto made from almonds?', answer: "Despite its almond-like flavor, most traditional amaretto is made primarily from apricot kernels, which contain the same flavor compound (benzaldehyde) as almonds. Some producers use actual almonds or a blend of both." },
-      { question: 'Is amaretto gluten-free?', answer: "Most amaretto is gluten-free, as it's made from a base spirit infused with apricot kernels or almonds and sweetened with sugar — no grain products involved. However, check individual brands if you have a severe sensitivity, as some may use grain-based neutral spirits." },
     ],
   },
   {
@@ -9278,7 +9146,7 @@ From there, work up to the Islay heavyweights. Many drinkers who initially disli
 Smoky whisky pairs beautifully with smoked salmon, strong cheeses (especially blue cheese), dark chocolate, and grilled meats. The cocktail world has also embraced peated Scotch — a Penicillin cocktail (blended Scotch, lemon, honey-ginger syrup, with a peated Scotch float) is one of the great modern classics.
     `,
     author: 'The Aged & Amber Spirits Team',
-    category: 'Scotch Whisky',
+    category: 'Scotch Education',
     date: 'November 17, 2026',
     isoDate: '2026-11-17',
     readTime: '6 min read',
@@ -9341,7 +9209,7 @@ Once the whisky capital of Scotland with over 30 distilleries, Campbeltown (a sm
 The regional map is a compass, not a rulebook. Start with Speyside if you prefer elegant and fruity. Try Islay if you want smoke and intensity. Explore Highland for breadth and variety. Sample Lowland for lightness and [gin](/shop/artisanal-gin/)-like delicacy. And seek out Campbeltown for something truly distinctive that doesn't fit any other box.
     `,
     author: 'The Aged & Amber Spirits Team',
-    category: 'Scotch Whisky',
+    category: 'Scotch Education',
     date: 'November 20, 2026',
     isoDate: '2026-11-20',
     readTime: '6 min read',
@@ -9350,127 +9218,6 @@ The regional map is a compass, not a rulebook. Start with Speyside if you prefer
     faqs: [
       { question: 'Which Scotch region is best for beginners?', answer: "Speyside is the most approachable region for beginners, with fruity, honeyed, and elegant malts that are easy to enjoy neat. Glenfiddich 12 and Glenlivet 12 are classic entry points." },
       { question: 'How many Scotch whisky regions are there?', answer: "There are five officially recognized Scotch whisky regions: Speyside, Highland, Islay, Lowland, and Campbeltown. The Islands (Skye, Orkney, Mull, Jura, Arran) are technically part of the Highland region but sometimes discussed separately due to their distinct maritime character." },
-    ],
-  },
-  {
-    slug: 'bourbon-vs-whiskey',
-    title: 'Bourbon vs Whiskey: What Makes Bourbon Different?',
-    excerpt: "Bourbon vs whiskey explained: the legal requirements that make bourbon a unique category, why it must be American, and common myths debunked.",
-    content: `
-"All [bourbon](/shop/bourbon-whiskey/) is whiskey, but not all whiskey is bourbon" is the standard line — but what specifically makes bourbon different from other whiskeys, and why do those differences matter for what ends up in your glass?
-
-## The Legal Definition
-
-Bourbon is defined by US federal law (27 CFR 5.143), and those legal requirements create every distinctive characteristic of the spirit:
-
-- **Made in the United States** — bourbon must be produced in the US. It does not have to be made in Kentucky, though roughly 95% of it is.
-- **Mash bill of at least 51% corn** — the grain recipe must be majority corn. Most bourbons use 60-80% corn, with the remainder being rye, wheat, and/or malted barley.
-- **Distilled to no more than 160 proof (80% ABV)** — this preserves more of the grain's flavor character than higher-proof distillation.
-- **Entered into the barrel at no more than 125 proof (62.5% ABV)** — again, preserving more flavor than a higher entry proof.
-- **Aged in new, charred oak containers** — this is the single biggest distinction. Bourbon MUST be aged in brand-new charred oak barrels. Not used barrels. Not uncharred barrels. New and charred.
-- **No added coloring, flavoring, or blending spirits** — what goes in the barrel must come back out without adulteration.
-
-For "straight bourbon," add a minimum of two years aging, plus a requirement to list the age if under four years.
-
-## Why These Rules Matter for Flavor
-
-The new charred oak barrel requirement is the most consequential. Because the barrel is brand-new, it has its full complement of wood sugars, vanillin, tannins, and color to give to the whiskey. That's why bourbon tends to be sweeter, more vanilla-forward, and more caramel-rich than [Scotch](/shop/scotch-whisky/) (which typically uses used bourbon barrels) or [Irish whiskey](/shop/irish-whiskey/) (also used barrels).
-
-The corn-majority mash bill contributes sweetness and body. Compare this to [rye whiskey](/shop/rye-whiskey/), which must be at least 51% rye grain and tends to be spicier and drier.
-
-## Common Myths
-
-**"Bourbon must be made in Kentucky"** — false. It must be made in the United States, but that's the only geographic requirement. There are excellent bourbons produced in Texas, New York, Colorado, Virginia, and many other states.
-
-**"Bourbon must be aged for a minimum number of years"** — false for regular bourbon. There's no minimum aging period. Straight bourbon requires two years; "bottled-in-bond" requires four years. Regular bourbon just needs to touch a new charred oak barrel, even briefly.
-
-**"Jack Daniel's isn't bourbon"** — technically, it meets every legal requirement for bourbon. Jack Daniel's chooses to call itself "Tennessee Whiskey" because it undergoes the Lincoln County Process (charcoal filtering before aging), which is an additional step, not a disqualifying one. Whether it's bourbon is a matter of branding, not law.
-
-## The Mash Bill Spectrum
-
-Within bourbon, the secondary grains create meaningful flavor differences:
-
-- **High-rye bourbon** (rye as the secondary grain, e.g., Four Roses, Bulleit) — spicier, more robust, with pepper and baking spice notes
-- **Wheated bourbon** (wheat as the secondary grain, e.g., Maker's Mark, Pappy Van Winkle, Larceny) — softer, rounder, with more caramel and honey sweetness
-- **Traditional bourbon** (balanced rye and barley, e.g., Wild Turkey, Jim Beam) — classic bourbon profile with balanced sweetness and spice
-
-## How to Explore
-
-Start with a classic mid-range bourbon neat or with a single ice cube: Buffalo Trace, Wild Turkey 101, or Evan Williams Single Barrel. Pay attention to the sweetness, the vanilla, and the caramel — those are the new oak barrel at work. Then try a wheated bourbon and a high-rye bourbon side by side to feel the mash bill difference. That comparison teaches more about bourbon than any tasting note ever could.
-    `,
-    author: 'The Aged & Amber Spirits Team',
-    category: 'Bourbon',
-    date: 'November 24, 2026',
-    isoDate: '2026-11-24',
-    readTime: '7 min read',
-    image: '/images/categories/bourbon-whiskey.webp',
-    tags: ['Bourbon', 'Whiskey Education', 'American Whiskey'],
-    faqs: [
-      { question: 'Does bourbon have to be made in Kentucky?', answer: "No. US federal law requires bourbon to be made in the United States, but it can be produced in any state. Kentucky produces roughly 95% of the world's bourbon, but excellent bourbons are made in many other states." },
-      { question: 'What is the difference between bourbon and rye whiskey?', answer: "Bourbon must have a mash bill of at least 51% corn, giving it a sweeter, rounder flavor. Rye whiskey must have at least 51% rye grain, producing a spicier, drier spirit. Both must be aged in new charred oak barrels." },
-      { question: 'Is Jack Daniel\'s a bourbon?', answer: "Jack Daniel\'s meets every legal requirement for bourbon but chooses to market itself as 'Tennessee Whiskey' because it uses the Lincoln County Process (charcoal filtering). Whether it's bourbon is a branding choice, not a legal distinction." },
-    ],
-  },
-  {
-    slug: 'what-is-mezcal',
-    title: 'What Is Mezcal? Beyond Tequila',
-    excerpt: "What is mezcal? How it differs from tequila, the agave varieties, the traditional production process, and why it's the most exciting spirit category right now.",
-    content: `
-If [tequila](/shop/tequila-mezcal/) is Mexico's most famous spirit, mezcal is its most fascinating one. The relationship between the two is simple: all tequila is mezcal, but not all mezcal is tequila. Tequila is a specific type of mezcal made only from blue Weber agave in designated regions. Mezcal is the broader category — any spirit distilled from the fermented heart of an agave plant.
-
-## How Mezcal Is Made
-
-Traditional mezcal production is one of the most labor-intensive processes in the spirits world:
-
-**Harvesting** — mature agave plants (which take 7-30+ years to reach maturity depending on variety) are harvested by hand. The jimador strips away the spiky leaves to reveal the piña — the dense, starchy heart of the plant, which can weigh 50-200+ pounds.
-
-**Roasting** — this is where mezcal gets its signature smokiness. The piñas are roasted in underground pit ovens (palenques) lined with hot rocks, covered with earth, and left to cook for 3-5 days. The slow underground roasting caramelizes the agave sugars and infuses the plant with smoke — a fundamentally different process from tequila production, which typically uses above-ground ovens or autoclaves.
-
-**Crushing** — the roasted piñas are crushed to extract their juice. Traditional producers use a tahona (a large stone wheel pulled by a horse or donkey); others use mechanical shredders.
-
-**Fermentation** — the extracted juice ferments in open-air wooden vats, stone pits, or other vessels, using wild yeast from the environment. This wild fermentation contributes significantly to mezcal's complex, terroir-driven character.
-
-**Distillation** — typically double-distilled in small copper or clay pot stills, producing a spirit that retains enormous flavor complexity from the agave and the production process.
-
-## The Agave Diversity
-
-This is mezcal's greatest asset. Where tequila is limited to blue Weber agave, mezcal can be made from over 50 different agave species, each with a distinct flavor profile:
-
-- **Espadín** — the most common mezcal agave (about 90% of production), relatively quick to mature (7-8 years), producing accessible, well-balanced mezcal
-- **Tobalá** — a small, wild agave that grows at high altitudes, producing complex, floral, mineral mezcal. Highly prized and increasingly rare.
-- **Madrecuixe** — herbaceous and savory, with green and vegetal notes
-- **Tepeztate** — takes 25-35 years to mature; produces intensely aromatic, complex mezcal
-- **Arroqueño** — large, wild agave producing bold, floral, spicy mezcal
-
-## Mezcal Categories
-
-**Mezcal** (no additional designation) — allows modern production methods, industrial equipment, and espadín or cultivated agaves.
-
-**Mezcal Artesanal** — requires traditional methods: pit roasting, stone crushing or manual shredding, fermentation in wood or stone, and copper or clay pot distillation.
-
-**Mezcal Ancestral** — the most traditional: pit roasting, tahona crushing, fermentation in stone or wood, and distillation exclusively in clay pots. No modern equipment allowed.
-
-## The Worm Myth
-
-The worm (gusano) sometimes found in mezcal bottles is not a sign of quality or authenticity — it's a marketing gimmick that dates to the 1950s. Serious mezcal producers don't put worms in their bottles. The practice has nothing to do with traditional mezcal culture.
-
-## How to Drink Mezcal
-
-Sip it neat at room temperature, ideally from a wide-mouthed glass or a traditional jícara (a shallow gourd cup). Take small sips and let the spirit sit on your palate — good mezcal reveals layers of flavor over time. Many mezcal bars serve it with orange slices and sal de gusano (a chili-worm salt) rather than lime and regular salt.
-
-Mezcal also makes extraordinary cocktails. A mezcal Negroni, mezcal Margarita, or Oaxaca Old Fashioned (mezcal, tequila, agave, Angostura) are all modern classics worth trying.
-    `,
-    author: 'The Aged & Amber Spirits Team',
-    category: 'Tequila & Mezcal',
-    date: 'November 27, 2026',
-    isoDate: '2026-11-27',
-    readTime: '7 min read',
-    image: '/images/categories/tequila-mezcal.webp',
-    tags: ['Mezcal', 'Tequila', 'Agave Spirits', 'Mexican Spirits'],
-    faqs: [
-      { question: 'What is the difference between mezcal and tequila?', answer: "All tequila is a type of mezcal, but not all mezcal is tequila. Tequila must be made from blue Weber agave in designated regions using above-ground ovens. Mezcal can be made from 50+ agave species, and traditional production uses underground pit roasting, which gives it a distinctive smoky character." },
-      { question: 'Why is mezcal smoky?', answer: "The smokiness comes from the traditional production method: agave hearts (piñas) are roasted in underground pit ovens lined with hot rocks and covered with earth for 3-5 days. This slow underground roasting infuses the agave with smoke flavor, unlike tequila's above-ground oven cooking." },
-      { question: 'Is the worm in mezcal real?', answer: "The worm (gusano) is real — it's a moth larva — but it's a marketing gimmick from the 1950s, not a traditional practice. Quality mezcal producers do not put worms in their bottles, and its presence says nothing about the spirit's quality." },
     ],
   },
   {
@@ -9521,7 +9268,7 @@ Not an official aging category but an increasingly popular style: añejo or extr
 More than age category, look for "100% agave" or "100% de agave" on the label. Tequila that doesn't carry this designation is "mixto" — it can contain up to 49% sugar from non-agave sources (usually cane sugar), producing a harsher, less complex spirit. This is the single biggest quality distinction in tequila, more important than whether it's blanco or añejo.
     `,
     author: 'The Aged & Amber Spirits Team',
-    category: 'Tequila & Mezcal',
+    category: 'Tequila Education',
     date: 'November 30, 2026',
     isoDate: '2026-11-30',
     readTime: '6 min read',
@@ -9596,7 +9343,7 @@ All three are sparkling [wines](/shop/fine-wine/), but [Champagne](/shop/champag
 **For celebration**: Champagne. Sometimes the occasion calls for the real thing — and that's perfectly valid.
     `,
     author: 'The Aged & Amber Spirits Team',
-    category: 'Champagne & Sparkling',
+    category: 'Champagne Education',
     date: 'December 3, 2026',
     isoDate: '2026-12-03',
     readTime: '6 min read',
@@ -9619,7 +9366,7 @@ Whiskey and cocktails have been intertwined since the word "cocktail" was first 
 The original cocktail — the drink that defined the word.
 
 **Recipe:**
-- 2 oz [bourbon](/shop/bourbon-whiskey/) or [rye whiskey](/shop/rye-whiskey/)
+- 2 oz [bourbon](/shop/bourbon-whiskey/) or [rye whiskey](/shop/other-whiskey/)
 - 1 sugar cube (or 0.25 oz rich simple syrup)
 - 2-3 dashes Angostura bitters
 - Orange peel for garnish
@@ -9726,7 +9473,7 @@ The Negroni is one of the simplest and most perfect cocktails ever created: equa
 The Negroni's whiskey sibling, created by American expatriate Erskine Gwynne in 1920s Paris.
 
 **Recipe:**
-- 1.5 oz [bourbon](/shop/bourbon-whiskey/) or [rye whiskey](/shop/rye-whiskey/)
+- 1.5 oz [bourbon](/shop/bourbon-whiskey/) or [rye whiskey](/shop/other-whiskey/)
 - 1 oz sweet vermouth
 - 1 oz Campari
 - Orange peel for garnish
@@ -9848,7 +9595,7 @@ The result is light, refreshing, and food-friendly — perfect alongside Japanes
 **Suntory Toki** (~$30) — a blend designed for highballs, clean and approachable. **Nikka From The Barrel** (~$60) — a cask-strength blend with enormous depth for the price, excellent neat. **Hibiki Harmony** (~$70) — an elegant blend showcasing Suntory's blending mastery.
     `,
     author: 'The Aged & Amber Spirits Team',
-    category: 'Japanese Whisky',
+    category: 'Japanese Whisky Education',
     date: 'December 12, 2026',
     isoDate: '2026-12-12',
     readTime: '8 min read',
@@ -9858,76 +9605,6 @@ The result is light, refreshing, and food-friendly — perfect alongside Japanes
       { question: 'Is Japanese whisky the same as Scotch?', answer: "Japanese whisky was modeled on Scotch and uses the same fundamental methods (malted barley, pot still distillation, oak aging), but has developed its own character through different water sources, mizunara oak aging, meticulous production approaches, and a unique blending philosophy where distilleries don't trade stock with each other." },
       { question: 'Why is Japanese whisky so expensive?', answer: "Limited production capacity, global demand that far exceeds supply (especially for aged single malts), and Japan's reputation for exceptional quality all drive prices up. Some age-stated Japanese whiskies have been discontinued entirely because the distilleries can't keep up with demand. Speculation and secondary market activity also inflate prices." },
       { question: 'What is a Japanese highball?', answer: "A carefully prepared whisky and soda water drink that's Japan's most popular way to enjoy whisky. Unlike a casual mixed drink, it uses specific ratios, chilled carbonated water, lots of ice, and precise stirring (traditionally 13 times) to create a light, effervescent, food-friendly drink." },
-    ],
-  },
-  {
-    slug: 'cognac-vs-brandy',
-    title: "Cognac vs Brandy: What's the Difference?",
-    excerpt: "Cognac vs brandy explained: why all cognac is brandy but not all brandy is cognac, the aging classifications, and what VS, VSOP, and XO mean.",
-    content: `
-[Cognac](/shop/cognac-brandy/) is to brandy what Champagne is to sparkling wine — a specific, legally protected subcategory produced in one place using regulated methods. Understanding the relationship unlocks both categories.
-
-## The Basic Distinction
-
-**Brandy** is any spirit distilled from fermented fruit juice. The term is enormously broad — grape brandy, apple brandy (Calvados), pear brandy, cherry brandy (Kirsch), plum brandy (slivovitz) — all qualify. When someone says "brandy" without qualification, they usually mean grape brandy.
-
-**Cognac** is grape brandy produced in the Cognac region of southwestern France, following strict regulations governing grape varieties, distillation methods, and aging.
-
-## What Makes Cognac Cognac
-
-The legal requirements are specific:
-
-- **Geography** — produced in the delimited Cognac region (six growing areas called crus, each with distinct soil characteristics)
-- **Grapes** — primarily Ugni Blanc (called Trebbiano in Italy), a high-acid, low-alcohol grape that's ideal for distillation
-- **Distillation** — double-distilled in traditional copper pot stills (alembics) between November 1 and March 31
-- **Aging** — minimum 2 years in French oak barrels (Limousin or Tronçais oak)
-- **Blending** — most Cognacs are blends of eaux-de-vie (individual distillates) from different years, areas, and barrels, assembled by the cellar master
-
-## The Age Classifications
-
-These tell you the minimum age of the youngest eau-de-vie in the blend:
-
-- **VS (Very Special)** — minimum 2 years aging. Fresh, fruity, often used in cocktails.
-- **VSOP (Very Superior Old Pale)** — minimum 4 years. More complex, with developing oak character. The sweet spot for versatility.
-- **XO (Extra Old)** — minimum 10 years (raised from 6 in 2018). Rich, complex, with pronounced dried fruit, chocolate, and spice. Primarily for sipping.
-- **XXO** — minimum 14 years. The newest official category.
-- **Hors d'Age** — beyond classification, typically 30+ years. Rare, expensive, and extraordinary.
-
-## The Big Four Houses
-
-**Hennessy** — the world's largest Cognac producer, known for consistent quality across the range. VS is the world's best-selling Cognac.
-
-**Rémy Martin** — focuses exclusively on Fine Champagne (a blend of Grande Champagne and Petite Champagne crus). Known for fruity, floral character.
-
-**Martell** — the oldest of the big houses (founded 1715). Known for a lighter, more elegant style using Tronçais oak.
-
-**Courvoisier** — historically associated with Napoleon. Known for smooth, floral, slightly lighter Cognacs.
-
-Beyond the big four, smaller producers like Pierre Ferrand, Delamain, and Hine produce exceptional Cognacs that often offer better value.
-
-## Cognac in Cocktails
-
-Cognac was the original base spirit for many classic cocktails before Prohibition shifted American tastes toward [bourbon](/shop/bourbon-whiskey/) and [rye](/shop/rye-whiskey/):
-
-- **Sidecar** — Cognac, Cointreau, lemon juice (the most famous Cognac cocktail)
-- **French 75** — originally made with Cognac, not gin: Cognac, lemon juice, simple syrup, topped with [Champagne](/shop/champagne-sparkling/)
-- **Vieux Carré** — Cognac, rye, sweet vermouth, Bénédictine, Peychaud's and Angostura bitters
-- **Brandy Alexander** — Cognac, crème de cacao, cream
-
-## Why Cognac Costs More Than Most Brandy
-
-The geographic limitation (only the Cognac region), strict production regulations, mandatory multi-year aging in expensive French oak, and the blending expertise required all contribute to higher production costs. Mass-market brandy can be produced anywhere, from any grape, aged minimally or not at all, and distilled more efficiently — which explains the price gap.
-    `,
-    author: 'The Aged & Amber Spirits Team',
-    category: 'Cognac & Brandy',
-    date: 'December 15, 2026',
-    isoDate: '2026-12-15',
-    readTime: '6 min read',
-    image: '/images/categories/cognac-brandy.webp',
-    tags: ['Cognac', 'Brandy', 'French Spirits', 'Spirits Education'],
-    faqs: [
-      { question: 'What do VS, VSOP, and XO mean on Cognac labels?', answer: "They indicate the minimum age of the youngest component in the blend. VS (Very Special): minimum 2 years. VSOP (Very Superior Old Pale): minimum 4 years. XO (Extra Old): minimum 10 years. The actual blend typically contains much older eaux-de-vie than the minimum." },
-      { question: 'Is Cognac better than other brandies?', answer: "Not inherently — Cognac is a specific style of brandy with strict production regulations that ensure a certain quality floor and character. Excellent brandies are produced worldwide (Armagnac, Calvados, pisco, South African brandy). Cognac's reputation comes from centuries of refinement, not from being objectively superior to all other brandies." },
     ],
   },
   {
@@ -9994,7 +9671,7 @@ Worth calling out as its own style: Jamaican rum is known for "hogo" (from the F
 Rum's lack of universal regulations means you need to pay more attention to the producer and country of origin than the label claims. "Aged 15 years" on a rum bottle from some countries means exactly what it says; from others, it may include solera-blended younger rums or added sugar. Seek out honest producers, and you'll find a spirit category with more range and value than almost anything else behind the bar.
     `,
     author: 'The Aged & Amber Spirits Team',
-    category: 'Rum',
+    category: 'Rum Education',
     date: 'December 18, 2026',
     isoDate: '2026-12-18',
     readTime: '7 min read',
@@ -10069,7 +9746,7 @@ Most gins list their botanicals, though the exact recipe (proportions, method) i
 Different botanical profiles work better in different cocktails. A juniper-forward London Dry shines in a Martini, [Negroni](/blog/negroni-variations/), or Gin & Tonic where you want classic gin character. A citrus-heavy contemporary gin might work better in a Tom Collins or Gimlet. A floral gin could be lovely in a French 75 or Aviation. Matching the gin to the cocktail is one of the most rewarding aspects of exploring the category.
     `,
     author: 'The Aged & Amber Spirits Team',
-    category: 'Gin',
+    category: 'Gin Education',
     date: 'December 21, 2026',
     isoDate: '2026-12-21',
     readTime: '7 min read',
@@ -10080,4 +9757,741 @@ Different botanical profiles work better in different cocktails. A juniper-forwa
       { question: 'What is the difference between London Dry gin and other gins?', answer: "London Dry is a production method and legal category, not a geographic designation. It requires that all flavoring come from botanical distillation (no post-distillation flavoring), no added sweetener beyond tiny amounts, and nothing artificial. It tends to be juniper-forward and clean. Other gin styles allow post-distillation additions and may emphasize different flavors." },
     ],
   },
+  {
+    slug: 'grower-vs-grande-marque-champagne',
+    title: "Grower Champagne vs Grande Marque: What's the Difference?",
+    excerpt: "Grower Champagne and Grande Marque bottles come from fundamentally different production models. Here's what separates the two and why it matters.",
+    content: `
+The [Champagne](/shop/champagne-sparkling/) world is split into two broad camps that most casual drinkers never hear about: the grandes marques — the globally recognized luxury houses — and the grower producers, smaller estates that grow their own grapes and make their own wine. The distinction matters more than most wine labels suggest.
+
+## What Is a Grande Marque?
+
+A grande marque (literally "great brand") is one of the large, historically established Champagne houses — names like Moët & Chandon, Veuve Clicquot, Krug, Bollinger, and Dom Pérignon. These houses typically own some vineyards but purchase the majority of their grapes from hundreds of independent growers across the Champagne region. Their business model is built around consistency: blending grapes from many sources and multiple vintages to maintain a recognizable house style year after year, regardless of vintage variation.
+
+The scale is significant. A single grande marque may produce tens of millions of bottles annually, drawing from grapes grown across dozens of villages and hundreds of individual vineyard plots.
+
+## What Is Grower Champagne?
+
+Grower Champagne (sometimes called "farmer fizz" in British trade circles) comes from producers who grow their own grapes and vinify them on-site. The French term is **récoltant-manipulant**, abbreviated **RM** on the label — a designation that legally means the producer grew at least 95% of the grapes used in the bottle.
+
+These estates are typically small, often family-run, producing anywhere from a few thousand to perhaps 200,000 bottles per year — a fraction of what a grande marque ships. Because their grapes come from a single estate or a small cluster of owned parcels, grower Champagnes tend to reflect a specific terroir rather than a blended house style.
+
+## How to Tell Them Apart on the Label
+
+The quickest way to identify what you're holding is the two-letter code printed in small type on the front or back label:
+
+- **RM** (Récoltant-Manipulant) — grower producer, estate-grown grapes
+- **NM** (Négociant-Manipulant) — a house that buys grapes, which includes all grandes marques
+- **CM** (Coopérative de Manipulation) — a cooperative that vinifies members' grapes
+
+Most shoppers never notice these codes, but they tell you more about what's in the bottle than the brand name does.
+
+## Why Grower Champagne Has Gained a Following
+
+The appeal is specificity. Where a grande marque aims for a consistent, reproducible profile across millions of bottles, a grower's wine reflects a particular place and a particular year more directly. Vintage variation is a feature, not a flaw — each release can taste meaningfully different from the last.
+
+For [wine](/shop/fine-wine/) enthusiasts who value terroir-driven character over brand consistency, grower Champagne offers a different kind of drinking experience: less polished, sometimes more idiosyncratic, but often with a sense of place that large-house blends deliberately smooth out.
+
+## Which Is Better?
+
+Neither, categorically. Grandes marques offer reliability, wide availability, and the technical excellence that comes from massive blending libraries and deep reserve wine stocks. Grower Champagnes offer individuality, terroir expression, and often better value at equivalent quality levels — since you're not paying for the marketing budget of a global luxury brand.
+
+The practical advice: if you already know you enjoy Champagne and want to explore further, seeking out RM-labeled bottles is one of the most rewarding ways to deepen your understanding of the region.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Champagne Education',
+    date: 'December 10, 2026',
+    isoDate: '2026-12-10',
+    readTime: '5 min read',
+    image: '/images/categories/champagne-sparkling.webp',
+    tags: ['Champagne', 'Wine Education', 'Grower Champagne', 'Spirits Guide'],
+    faqs: [
+      { question: 'What does RM mean on a Champagne label?', answer: 'RM stands for Récoltant-Manipulant, meaning the producer grew at least 95% of the grapes used in the bottle and made the wine themselves — this is the official designation for grower Champagne.' },
+      { question: 'Is grower Champagne better than grande marque?', answer: 'Neither is categorically better. Grandes marques offer consistency and technical excellence from deep blending resources. Grower Champagnes offer terroir-driven individuality and often better value since there is no global marketing budget built into the price.' },
+      { question: 'How can I tell if a Champagne is from a grower or a large house?', answer: 'Look for the two-letter code on the label: RM means grower, NM means négociant (which includes all large houses), and CM means cooperative. The code is usually printed in small type on the front or back label.' },
+    ],
+  },
+  {
+    slug: 'how-to-read-champagne-label',
+    title: 'How to Read a Champagne Label: Every Term Decoded',
+    excerpt: 'Champagne labels carry more regulated information than almost any other wine. Here is what every term, code, and designation actually means.',
+    content: `
+A [Champagne](/shop/champagne-sparkling/) label packs more legally regulated information into a small space than almost any other category of wine or spirit. Knowing how to read it turns a confusing jumble of French terms into genuinely useful buying information.
+
+## The Producer Type Code
+
+Printed in small text, usually on the front label near the bottom or on the back, a two-letter code tells you who made the wine:
+
+- **NM** — Négociant-Manipulant: a house that buys grapes (all major houses)
+- **RM** — Récoltant-Manipulant: a grower who made wine from their own grapes
+- **CM** — Coopérative de Manipulation: a co-op vinifying members' grapes
+- **RC** — Récoltant-Coopérateur: a grower selling co-op-made wine under their own label
+- **MA** — Marque d'Acheteur: a buyer's own brand (supermarket labels, private labels)
+
+## Sweetness Level (Dosage)
+
+The dosage designation tells you how much sugar was added before final corking:
+
+- **Brut Nature / Zero Dosage** — 0-3 g/L sugar, the driest style
+- **Extra Brut** — 0-6 g/L
+- **Brut** — 0-12 g/L (the most common style, still quite dry)
+- **Extra Dry** — 12-17 g/L (confusingly, sweeter than Brut)
+- **Sec** — 17-32 g/L
+- **Demi-Sec** — 32-50 g/L (noticeably sweet)
+- **Doux** — 50+ g/L (rare, dessert-sweet)
+
+## Vintage vs Non-Vintage
+
+- **Non-Vintage (NV)** — blended from multiple harvest years for a consistent house style. No year on the label. This is the majority of Champagne produced.
+- **Vintage** — made entirely from grapes harvested in a single year, printed on the label. Only declared in exceptional years.
+- **Prestige Cuvée** — the house's top bottling (Dom Pérignon, La Grande Dame, Cristal). Usually vintage-dated and made from the best parcels.
+
+## Blanc de Blancs and Blanc de Noirs
+
+- **Blanc de Blancs** — made entirely from white grapes (Chardonnay). Tends toward citrus, mineral, and elegant profiles.
+- **Blanc de Noirs** — made entirely from black grapes (Pinot Noir and/or Pinot Meunier). Often richer and more full-bodied.
+- **Rosé** — either blended with a small amount of still red [wine](/shop/fine-wine/) or made by brief skin contact with black grapes.
+
+## Village and Vineyard Designations
+
+Some labels include village names and vineyard classifications:
+
+- **Grand Cru** — grapes sourced from one of the 17 villages rated 100% on the historical échelle des crus scale.
+- **Premier Cru** — grapes from villages rated 90-99%.
+
+These designations only appear on some bottles and are not required.
+
+## What the Label Does Not Tell You
+
+Champagne labels do not typically disclose the exact grape blend percentages, the specific vineyard parcels used, the base wine vintage(s) in a non-vintage blend, or the disgorgement date — though some producers voluntarily include disgorgement dates, which indicate freshness.
+
+## Practical Takeaway
+
+The two most useful pieces of information for everyday buying decisions are the **sweetness level** (Brut, Extra Brut, etc.) and the **producer type code** (NM vs RM). Those two data points tell you more about what to expect in the glass than the brand name or the price.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Champagne Education',
+    date: 'December 12, 2026',
+    isoDate: '2026-12-12',
+    readTime: '6 min read',
+    image: '/images/categories/champagne-sparkling.webp',
+    tags: ['Champagne', 'Wine Education', 'Label Reading', 'Spirits Guide'],
+    faqs: [
+      { question: 'What does Brut mean on a Champagne label?', answer: 'Brut indicates the Champagne contains 0-12 grams of sugar per liter, making it quite dry. It is the most common sweetness level and the default style for most major houses.' },
+      { question: 'What is the difference between Blanc de Blancs and Blanc de Noirs Champagne?', answer: 'Blanc de Blancs is made entirely from white Chardonnay grapes and tends toward citrus and mineral character. Blanc de Noirs is made entirely from black grapes (Pinot Noir and/or Pinot Meunier) and tends to be richer and more full-bodied.' },
+    ],
+  },
+  {
+    slug: 'what-makes-good-vodka',
+    title: "What Makes a Good Vodka? Beyond the Marketing",
+    excerpt: 'Distillation count, base ingredient, and filtration method all affect vodka quality. Here is what actually matters and what is just marketing.',
+    content: `
+[Vodka](/shop/craft-vodka/) is the world's best-selling spirit category, and also the one most cluttered with marketing claims that obscure what actually makes one bottle different from another. "Five times distilled," "diamond filtered," "crafted from glacier water" — these phrases appear on hundreds of labels. Some reflect genuine production choices. Many don't.
+
+## Base Ingredient Matters More Than Most Realize
+
+Vodka can be distilled from almost any fermentable agricultural product. The most common bases are:
+
+- **Grain** (wheat, rye, corn) — the global default. Wheat-based vodkas tend toward a softer, slightly sweet character. Rye-based vodkas often have a subtle spiciness and more body.
+- **Potato** — historically associated with Polish and Scandinavian production. Potato vodkas tend to have a creamier, fuller mouthfeel.
+- **Grape** — produces a notably smooth, slightly fruity vodka. Common in French production.
+- **Corn** — yields a naturally sweet, clean profile. Common in American craft distilling.
+
+The base ingredient is not just a marketing detail — it genuinely affects flavor and texture, even in a category defined by relative neutrality.
+
+## Distillation Count: Diminishing Returns
+
+Multiple distillation runs remove congeners (flavor compounds and impurities), producing a cleaner spirit. But the returns diminish sharply after three or four distillations. By the fifth or sixth pass, the spirit is already so clean that additional runs make no meaningful difference to the finished product — the claim becomes marketing rather than a production distinction.
+
+What matters more than the number of distillation passes is the **type of still** (column stills produce a cleaner spirit than pot stills for vodka's purposes) and the **skill of the distiller** in making precise cuts between heads, hearts, and tails.
+
+## Filtration: Real Differences, Overhyped Claims
+
+Common filtration methods include activated charcoal, silver, quartz, and various proprietary materials. Charcoal filtration is the industry standard and genuinely effective at removing unwanted compounds. More exotic filtration materials (diamonds, gold, lava rock) are almost always marketing — the filtration medium matters far less than the quality of the distillate entering it.
+
+## Water Quality
+
+Vodka is typically diluted from still-strength to bottling proof with water, and the mineral content and purity of that water does affect the final product. This is one area where "glacial spring water" or "natural limestone-filtered water" claims can be substantive rather than purely cosmetic.
+
+## How to Evaluate Without Marketing
+
+The most reliable indicators of vodka quality are:
+
+- **Mouthfeel** — a good vodka has a clean, smooth texture without harshness or burn
+- **Finish** — quality shows in a clean, non-lingering finish rather than a hot or chemical aftertaste
+- **Neat tasting** — the best test for any vodka is sipping it at room temperature, neat, where flaws have nowhere to hide
+
+For [cocktail](/shop/bar-essentials/) use, a mid-priced, well-made grain vodka is typically the best value — ultra-premium bottles offer marginal improvement that disappears entirely when mixed with other ingredients.
+
+## The Bottom Line
+
+Base ingredient, distillation skill, and water quality are the genuine quality drivers. Distillation count beyond three or four, exotic filtration materials, and elaborate origin stories are more often marketing than substance. A $25 bottle made well can outperform a $60 bottle sold on narrative.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Vodka Education',
+    date: 'December 13, 2026',
+    isoDate: '2026-12-13',
+    readTime: '5 min read',
+    image: '/images/categories/craft-vodka.webp',
+    tags: ['Vodka', 'Spirits Guide', 'Vodka Education'],
+    faqs: [
+      { question: 'Does distilling vodka more times make it better?', answer: 'Up to a point. Three or four distillations meaningfully improve purity and smoothness. Beyond that, additional passes make little to no detectable difference — the spirit is already extremely clean, and higher distillation counts become a marketing claim rather than a production distinction.' },
+      { question: 'What is the best base ingredient for vodka?', answer: 'There is no single best base — it depends on what you prefer. Wheat vodkas tend to be soft and slightly sweet, rye vodkas have more body and subtle spice, potato vodkas are creamier, and grape vodkas are smooth with a faint fruitiness. The base genuinely affects the finished product.' },
+      { question: 'Is expensive vodka worth the price?', answer: 'For drinking neat or in simple vodka-forward cocktails, a well-made mid-priced bottle often performs comparably to ultra-premium options. For mixed drinks where other ingredients dominate, the difference becomes negligible.' },
+    ],
+  },
+  {
+    slug: 'single-pot-still-vs-single-malt-irish',
+    title: 'Single Pot Still vs Single Malt Irish Whiskey: What Sets Them Apart',
+    excerpt: 'Single pot still whiskey is uniquely Irish — a style no other country produces. Here is how it differs from single malt and why the distinction matters.',
+    content: `
+[Irish whiskey](/shop/irish-whiskey/) has two flagship single-distillery styles that sound similar but taste fundamentally different: single malt and single pot still. The distinction is not just a labeling technicality — it produces genuinely different whiskeys with different flavor profiles, and understanding it is essential to navigating Irish whiskey beyond the blends.
+
+## Single Malt Irish Whiskey
+
+Single malt Irish whiskey follows the same basic definition as Scotch single malt: made at a single distillery from 100% malted barley, distilled in pot stills. The malting process converts the barley's starches to sugars for fermentation, and the pot still distillation (typically triple-distilled in Ireland, versus double in most of Scotland) produces the spirit.
+
+The flavor profile tends toward fruity, floral, and honeyed notes — lighter and more approachable than many [Scotch](/shop/scotch-whisky/) single malts, partly due to Ireland's general preference for triple distillation and unpeated barley.
+
+## Single Pot Still Irish Whiskey
+
+This is the style unique to Ireland — no other country produces it. Single pot still whiskey is made from a **mixture of malted and unmalted barley**, distilled in pot stills at a single distillery. The inclusion of raw, unmalted barley is the defining difference.
+
+Historically, this style exists because of a British tax on malted barley imposed in the 1780s. Irish distillers responded by using a mix of malted and unmalted grain to reduce their tax burden while still producing a high-quality pot still spirit. The tax is long gone, but the style survived because it produces a genuinely distinctive whiskey.
+
+## The Flavor Difference
+
+The unmalted barley in single pot still whiskey contributes a **characteristic spicy, oily, creamy texture** that single malt does not have. It's often described as having a distinctive "pot still spice" — a peppery, almost gingery quality on the palate, combined with a richer, more viscous mouthfeel.
+
+Single malt, by contrast, tends to be smoother and more fruit-forward, without that signature spicy oiliness.
+
+The practical result: pour a Redbreast 12 (single pot still) and a Bushmills 10 (single malt) side by side, and even a relatively inexperienced drinker will notice they're different styles, not just different brands.
+
+## Which Major Brands Use Which Style?
+
+- **Single Pot Still:** Redbreast, Green Spot, Yellow Spot, Blue Spot, Red Spot, Powers John's Lane, Midleton
+- **Single Malt:** Bushmills, Tyrconnell, Teeling Single Malt, Dingle
+- **Blended** (may contain both): Jameson, Tullamore D.E.W., Writers' Tears
+
+## Why It Matters for Buying
+
+If you enjoy [bourbon](/shop/bourbon-whiskey/) and are exploring Irish whiskey, single pot still is often the more interesting bridge — the spice and body feel more familiar to bourbon drinkers than the lighter, fruit-driven single malt profile. Conversely, Scotch single malt drinkers often find Irish single malt the more natural crossover.
+
+Knowing the distinction means you can navigate Irish whiskey shelves with a purpose rather than buying blind.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Irish Whiskey Education',
+    date: 'December 14, 2026',
+    isoDate: '2026-12-14',
+    readTime: '5 min read',
+    image: '/images/categories/irish-whiskey.webp',
+    tags: ['Irish Whiskey', 'Whiskey Education', 'Single Pot Still', 'Single Malt'],
+    faqs: [
+      { question: 'What makes single pot still whiskey different from single malt?', answer: 'Single pot still whiskey is made from a mixture of malted and unmalted barley, while single malt uses only malted barley. The unmalted barley gives single pot still its signature spicy, oily, creamy character that single malt does not have.' },
+      { question: 'Is single pot still whiskey unique to Ireland?', answer: 'Yes. Single pot still is a legally defined Irish whiskey style that no other country produces. It originated partly as a response to historical British taxes on malted barley, but survived because the style produces a genuinely distinctive whiskey.' },
+      { question: 'Which Irish whiskey style is closest to bourbon?', answer: 'Single pot still Irish whiskey often appeals to bourbon drinkers because of its spice, body, and richer mouthfeel. Single malt Irish whiskey, being lighter and more fruit-forward, tends to appeal more to Scotch single malt drinkers.' },
+    ],
+  },
+  {
+    slug: 'best-non-alcoholic-spirits-for-cocktails',
+    title: 'Best Non-Alcoholic Spirits for Cocktails: What Actually Works',
+    excerpt: 'Not all non-alcoholic spirits perform the same in cocktails. Here is what to look for and which styles substitute best for which base spirits.',
+    content: `
+[Non-alcoholic spirits](/shop/na-spirits/) have improved dramatically in the past few years, but the category still has a core challenge: a zero-proof bottle cannot replicate the exact mouthfeel and warmth that alcohol provides. What the best ones CAN do is provide enough complexity, bitterness, and botanical character to make a genuinely satisfying cocktail that doesn't taste like it's missing something.
+
+## What Makes a Good NA Spirit for Cocktails
+
+The most important quality in a non-alcoholic spirit destined for cocktails is **body and bitterness**. Alcohol naturally adds mouthfeel and a mild burning sensation that the brain reads as "complexity." Without it, drinks taste thin unless the NA spirit compensates with:
+
+- **Botanical intensity** — strong herbal, spice, or citrus character
+- **Built-in bitterness** — from gentian, wormwood, or other bittering agents
+- **Capsaicin or piperine** — some brands use pepper extracts to simulate the warmth of alcohol
+
+Sweetness alone does not compensate. An NA spirit that tastes like slightly flavored sugar water will make a flat, one-dimensional cocktail no matter how well you mix it.
+
+## Best Substitution Approaches by Base Spirit
+
+**For gin cocktails:** Look for juniper-forward NA spirits with strong botanical character. These tend to be the most successful category because gin's identity is already botanical rather than barrel-derived. A good [gin](/shop/artisanal-gin/) substitute can make a credible G&T, Negroni, or Tom Collins.
+
+**For whiskey cocktails:** Harder to replicate. The barrel-aged character, vanilla, and caramel notes of whiskey come from years of wood interaction that no extraction process can fully reproduce. The best NA whiskey alternatives use smoked or toasted ingredients to approximate some of that warmth. They work better in cocktails (Old Fashioned, Whiskey Sour) than sipped neat.
+
+**For tequila/mezcal cocktails:** Some NA brands use agave-derived flavors and chili heat to approximate [tequila](/shop/tequila-mezcal/) character. These can work well in Margaritas and Palomas where citrus and salt do much of the heavy lifting.
+
+**For rum cocktails:** The most challenging substitution. [Rum](/shop/aged-dark-rum/)'s range (from light and grassy to dark and molasses-rich) is difficult to capture at zero proof. Tropical cocktails with strong fruit components (Daiquiri, Piña Colada) are the most forgiving formats.
+
+## Practical Tips for NA Cocktail Success
+
+- **Don't dilute as much.** Without alcohol's preservative effect, NA cocktails need less dilution. Stir or shake shorter than you would with spirits.
+- **Add texture.** A dash of saline solution, a barspoon of honey syrup, or a few drops of bitters (most are alcohol-based, but NA bitters exist) can add the depth that zero-proof spirits lack.
+- **Use [quality mixers](/shop/bar-essentials/).** When the base spirit is lighter, the tonic, soda, and juice quality matters more, not less.
+- **Serve cold.** Temperature masks the textural thinness that some NA spirits have at room temperature.
+
+## The Honest Assessment
+
+Non-alcoholic spirits work best in cocktails where the original recipe already has strong supporting flavors — citrus, bitters, tonic, herbs. They struggle most in spirit-forward formats (Martini, neat pours) where the alcohol itself is a primary flavor component. Setting that expectation honestly leads to better drinking experiences than pretending the swap is undetectable.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Non-Alcoholic Education',
+    date: 'December 16, 2026',
+    isoDate: '2026-12-16',
+    readTime: '5 min read',
+    image: '/images/categories/na-spirits.webp',
+    tags: ['Non-Alcoholic', 'Cocktails', 'Zero Proof', 'Spirits Guide'],
+    faqs: [
+      { question: 'Can non-alcoholic spirits really replace real spirits in cocktails?', answer: 'They can make genuinely satisfying cocktails, but they work best in recipes with strong supporting flavors like citrus, bitters, and tonic. Spirit-forward drinks like Martinis are the hardest to replicate because alcohol itself is a primary flavor component in those formats.' },
+      { question: 'What should I look for in a non-alcoholic spirit for mixing?', answer: 'Prioritize botanical intensity, built-in bitterness, and body. Avoid bottles that are primarily sweet — sweetness alone does not compensate for the complexity and mouthfeel that alcohol provides. Brands that use pepper extracts or bittering agents tend to perform better in cocktails.' },
+    ],
+  },
+  {
+    slug: 'what-is-dealcoholized-wine',
+    title: "What Is Dealcoholized Wine? How It's Made and What to Expect",
+    excerpt: 'Dealcoholized wine starts as real wine before the alcohol is removed. Here is how the process works and how the result compares to conventional wine.',
+    content: `
+Dealcoholized [wine](/shop/na-wine/) is exactly what the name suggests: wine that was fermented normally and then had its alcohol removed, typically down to below 0.5% ABV. It is not grape juice, not a wine-flavored beverage, and not made by simply stopping fermentation early. It starts as real wine — with all the complexity that fermentation produces — and then undergoes an additional step to extract the ethanol while preserving as much of the original character as possible.
+
+## How Alcohol Is Removed
+
+There are several commercial methods, each with trade-offs:
+
+**Vacuum Distillation** — The most common industrial method. Wine is heated under reduced pressure (vacuum), which lowers the boiling point of alcohol so it can be evaporated at temperatures low enough to minimize heat damage to the wine's aromatic compounds. The flavor impact is real but manageable — some volatile aromatics are lost along with the alcohol.
+
+**Spinning Cone Column** — A more advanced variation of vacuum distillation. The wine passes through a series of spinning cones that separate volatile aroma compounds first, then remove the alcohol, then recombine the saved aromas with the dealcoholized base. This produces the most flavor-faithful results but requires expensive specialized equipment.
+
+**Reverse Osmosis** — The wine is pushed through a membrane with pores small enough to separate alcohol and water from larger flavor molecules. The alcohol-water mixture is then distilled to remove the alcohol, and the water is recombined with the retained flavor concentrate. This cold process avoids heat damage entirely.
+
+## What Changes and What Doesn't
+
+**Lost:** Alcohol contributes body, mouthfeel, and a subtle warmth that dealcoholization cannot replace. The resulting wine will always feel lighter and thinner than its full-strength counterpart, regardless of the removal method used.
+
+**Preserved:** Acidity, tannin structure (in reds), fruit character, and much of the aromatic complexity. A well-made dealcoholized wine retains enough of its original identity that you can tell whether it was originally a Chardonnay or a Merlot.
+
+**Changed:** Sugar perception shifts. Alcohol suppresses the perception of sweetness, so removing it can make the residual sugar in the wine taste more prominent — some dealcoholized wines taste sweeter than the original even if no sugar was added.
+
+## How It Compares to Other NA Options
+
+Dealcoholized wine sits between [NA sparkling](/shop/na-champagne-sparkling/) grape juice (which was never fermented and has a much simpler flavor profile) and full-strength wine. It has genuine wine complexity — tannins, acidity, fermentation-derived flavors — that grape juice simply cannot provide, but it lacks the body and warmth of conventional wine.
+
+For [fine wine](/shop/fine-wine/) enthusiasts exploring alcohol-free options, dealcoholized wine is the closest analog available, and the quality gap has narrowed significantly as the technology has improved.
+
+## Practical Buying Advice
+
+- **Reds** tend to translate better than whites, because tannin structure provides body that partially compensates for the lost alcohol mouthfeel.
+- **Sparkling** dealcoholized wines often perform best of all, since carbonation adds texture and liveliness.
+- **Serve cold.** Lower temperatures mask the thinner body.
+- **Pair with food.** Dealcoholized wine works better alongside a meal than sipped on its own, where the missing body is more noticeable.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Non-Alcoholic Education',
+    date: 'December 17, 2026',
+    isoDate: '2026-12-17',
+    readTime: '6 min read',
+    image: '/images/categories/na-wine.webp',
+    tags: ['Non-Alcoholic', 'Wine Education', 'Dealcoholized Wine', 'Zero Proof'],
+    faqs: [
+      { question: 'Is dealcoholized wine the same as grape juice?', answer: 'No. Dealcoholized wine starts as fully fermented wine and then has the alcohol removed. It retains tannins, acidity, and fermentation-derived complexity that grape juice — which was never fermented — does not have.' },
+      { question: 'Does dealcoholized wine taste like real wine?', answer: 'It retains much of the original wine character — you can typically tell the grape variety and style — but it will always feel lighter and thinner because alcohol contributes body and mouthfeel that cannot be fully replaced after removal.' },
+      { question: 'How is alcohol removed from wine?', answer: 'The three main commercial methods are vacuum distillation (heating under reduced pressure), spinning cone column (separating aromas first, then removing alcohol), and reverse osmosis (filtering through a membrane). Each has trade-offs between flavor preservation and cost.' },
+    ],
+  },
+  {
+    slug: 'rhum-agricole-vs-molasses-rum',
+    title: "Rhum Agricole vs Molasses Rum: Two Fundamentally Different Spirits",
+    excerpt: 'Rhum agricole is made from fresh sugarcane juice, not molasses. The difference in raw material produces a genuinely different spirit from the ground up.',
+    content: `
+Most [rum](/shop/aged-dark-rum/) in the world is distilled from molasses — the dark, thick byproduct left over after sugar has been crystallized from sugarcane juice. Rhum agricole takes a completely different starting point: it is distilled directly from fresh-pressed sugarcane juice, before any sugar extraction takes place. This seemingly simple difference in raw material produces two genuinely distinct spirits.
+
+## The Raw Material Difference
+
+**Molasses-based rum** uses a byproduct. After sugarcane is harvested and its juice processed to extract crystallized sugar, the remaining thick, dark liquid (molasses) is fermented and distilled. Molasses is available year-round, can be stored and shipped, and produces a spirit with rich caramel, toffee, and dark-fruit characteristics.
+
+**Rhum agricole** uses the primary product — fresh sugarcane juice, pressed and fermented within hours of harvest. This means production is seasonal (limited to the sugarcane harvest, roughly February through June in the Caribbean) and tied to a specific place, since fresh juice cannot be shipped or stored the way molasses can.
+
+## Flavor Profile Differences
+
+The fresh-juice base gives rhum agricole a character that is fundamentally different from molasses rum:
+
+- **Grassy, vegetal, herbal** notes — fresh sugarcane's green, almost hay-like quality comes through clearly
+- **Brighter, more lifted** aromatics compared to molasses rum's deeper, darker profile
+- **Terroir expression** — because the cane juice reflects the soil and climate where it was grown, agricole rums from different estates and islands can taste meaningfully different
+
+Molasses rum, by contrast, tends toward:
+
+- **Caramel, toffee, brown sugar** sweetness
+- **Baking spice, dried fruit, chocolate** notes (especially in aged expressions)
+- **Richer, rounder** body
+
+## Where Rhum Agricole Comes From
+
+The style is most closely associated with the French Caribbean islands, particularly **Martinique**, which has an AOC (Appellation d'Origine Contrôlée) — the same type of geographic quality designation that governs [Cognac](/shop/cognac-brandy/) and Champagne. Martinique's AOC sets specific rules for sugarcane varieties, harvest methods, fermentation, distillation, and aging.
+
+Guadeloupe, Haiti, and Réunion also produce notable agricole-style rums, though without Martinique's formal AOC regulation.
+
+## Aging and Age Designations
+
+Rhum agricole uses a French-influenced age grading system:
+
+- **Blanc** — unaged or briefly rested, bottled clear
+- **Élevé Sous Bois** — aged 12-18 months in oak
+- **VO (Vieux)** — aged at least 3 years
+- **VSOP** — aged at least 4 years
+- **XO / Hors d'Âge** — aged at least 6 years
+
+Aged agricole develops complexity that combines the fresh-cane grassiness with barrel-derived vanilla, spice, and dried fruit — a profile quite different from aged molasses rum.
+
+## Which to Choose
+
+For sipping neat: aged rhum agricole (VO and above) offers a unique experience unlike any other spirit category — genuinely worth seeking out if you enjoy [whiskey](/shop/bourbon-whiskey/) or brandy.
+
+For cocktails: blanc agricole makes exceptional Ti'Punch (the French Caribbean's national cocktail) and adds a distinctive grassy complexity to Daiquiris. Molasses rum remains the better choice for most classic tiki drinks and dark-rum cocktails where you want that rich, caramel-forward character.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Rum Education',
+    date: 'December 18, 2026',
+    isoDate: '2026-12-18',
+    readTime: '6 min read',
+    image: '/images/categories/aged-dark-rum.webp',
+    tags: ['Rum', 'Rhum Agricole', 'Spirits Guide', 'Rum Education'],
+    faqs: [
+      { question: 'What is the difference between rhum agricole and regular rum?', answer: 'Rhum agricole is distilled from fresh-pressed sugarcane juice, while most regular rum is distilled from molasses (a byproduct of sugar production). This produces a fundamentally different flavor profile — agricole is grassy, herbal, and bright, while molasses rum is richer with caramel and toffee notes.' },
+      { question: 'Why is rhum agricole seasonal?', answer: 'Because it is made from fresh sugarcane juice that must be pressed and fermented within hours of harvest, production is limited to the sugarcane harvest season (roughly February through June in the Caribbean). Molasses, by contrast, can be stored year-round.' },
+    ],
+  },
+  {
+    slug: 'cognac-age-grades-vs-vsop-xo',
+    title: 'VS, VSOP, XO: Cognac Age Grades Decoded',
+    excerpt: 'Cognac age designations are legally regulated minimum ages. Here is what VS, VSOP, XO, and the newer XXO actually guarantee about the bottle.',
+    content: `
+[Cognac](/shop/cognac-brandy/) uses a system of age designations that are among the most strictly regulated in the spirits world. Unlike many whiskey age statements, which refer to the youngest spirit in the blend, Cognac's grades are enforced by the Bureau National Interprofessionnel du Cognac (BNIC) and represent legally binding minimum aging requirements.
+
+## The Official Age Grades
+
+- **VS (Very Special)** — the youngest eau-de-vie in the blend must be aged at least **2 years** in oak
+- **VSOP (Very Superior Old Pale)** — minimum **4 years** in oak
+- **XO (Extra Old)** — minimum **10 years** in oak (raised from 6 years in 2018)
+- **XXO (Extra Extra Old)** — minimum **14 years** in oak (introduced in 2018)
+
+Important: these are **minimums for the youngest component**. A VSOP Cognac may contain eaux-de-vie that are significantly older than 4 years — many houses use considerably older components in their blends to achieve the desired flavor profile. The grade only guarantees what the youngest spirit in the bottle is.
+
+## What the Age Grades Tell You About Flavor
+
+The aging process drives a predictable flavor evolution:
+
+**VS (2+ years):** Fresh, vibrant, fruit-forward. Floral notes, citrus, fresh grape character still prominent. The oak influence is light — vanilla and light spice rather than deep wood notes. Best for cocktails where you want Cognac's character without heavy oak.
+
+**VSOP (4+ years):** More balanced between fruit and wood. Vanilla, dried fruit, and baking spices become more prominent. The spirit has mellowed but retains brightness. The most versatile grade — good neat, on ice, or in cocktails.
+
+**XO (10+ years):** Rich, complex, contemplative. Dark chocolate, dried fruit, leather, tobacco, rancio (the distinctive nutty, mushroom-like character that develops in very long-aged Cognac). Primarily a sipping spirit — using XO in cocktails is not wrong, but most of its complexity will be buried.
+
+**XXO (14+ years):** The deepest expression of aged Cognac's character. Extended wood interaction produces extraordinary complexity, with rancio often dominant alongside dried fruit, spice, and profound depth. Strictly for sipping.
+
+## Beyond the Official Grades
+
+Some additional terms you may encounter:
+
+- **Napoléon** — historically used for Cognac aged beyond VSOP but below XO. Not officially defined by age in the same binding way, but typically indicates 6-10 years.
+- **Hors d'Âge** — literally "beyond age." Used for Cognac the house considers too old to grade conventionally, typically well beyond XO minimums.
+- **Extra** — similar to Hors d'Âge, indicating exceptional age.
+- **Vintage / Millésime** — Cognac from a single harvest year, rare and usually very long-aged.
+
+## The Cru System
+
+Cognac also has six designated growing areas (crus), ranked by the quality of spirit they typically produce:
+
+1. Grande Champagne — the most prized
+2. Petite Champagne
+3. Borderies
+4. Fins Bois
+5. Bons Bois
+6. Bois Ordinaires
+
+**Fine Champagne** on a label means the blend contains only Grande and Petite Champagne eaux-de-vie, with at least 50% from Grande Champagne.
+
+## Practical Buying Advice
+
+For cocktails (Sidecar, [Brandy](/shop/cognac-brandy/) Alexander, Cognac & Tonic): VS or VSOP — save your money on the spirit and spend it on fresh citrus and quality ingredients.
+
+For sipping neat or with a single ice cube: VSOP is the sweet spot of value and quality. XO when you want a special-occasion experience. XXO for the most dedicated Cognac drinkers exploring the outer limits of the category.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Cognac Education',
+    date: 'December 19, 2026',
+    isoDate: '2026-12-19',
+    readTime: '6 min read',
+    image: '/images/categories/cognac-brandy.webp',
+    tags: ['Cognac', 'Brandy', 'Spirits Guide', 'Age Statements'],
+    faqs: [
+      { question: 'What is the difference between VS, VSOP, and XO Cognac?', answer: 'VS requires at least 2 years of oak aging for the youngest spirit in the blend, VSOP requires at least 4 years, and XO requires at least 10 years. These are legally enforced minimums — many houses use older components than the grade requires.' },
+      { question: 'What does XXO Cognac mean?', answer: 'XXO (Extra Extra Old) is a grade introduced in 2018 requiring a minimum of 14 years of oak aging for the youngest eau-de-vie in the blend. It represents the deepest, most complex expression of aged Cognac.' },
+      { question: 'Which Cognac grade is best for cocktails?', answer: 'VS or VSOP. Their fresh fruit character and balanced oak work well in mixed drinks without wasting the deeper complexity of XO or XXO, which is best appreciated neat.' },
+    ],
+  },
+  {
+    slug: 'what-is-cristalino-tequila',
+    title: 'What Is Cristalino Tequila? The Newest Category Explained',
+    excerpt: 'Cristalino tequila is aged tequila filtered to remove its color. Here is how it is made, why it exists, and whether the concept actually works.',
+    content: `
+Cristalino is the fastest-growing subcategory in [tequila](/shop/tequila-mezcal/), and also one of the most debated. The concept is simple: take an aged tequila — typically añejo or extra añejo — and filter it through activated charcoal to remove the color imparted by barrel aging, producing a crystal-clear spirit that retains some of the aged tequila's smooth, rounded character while looking like a blanco.
+
+## How Cristalino Is Made
+
+The production process begins identically to any aged tequila: 100% blue Weber agave is harvested, cooked, fermented, and distilled, then placed into oak barrels for aging. For añejo cristalino, that means at least one year in oak; for extra añejo cristalino, at least three years.
+
+After aging, the tequila undergoes charcoal filtration — the same basic process used in vodka production — which strips out the color compounds (tannins and other wood-derived pigments) absorbed from the barrel. The result is a clear spirit with a smoother, rounder profile than unaged blanco but without the amber color of a traditional añejo.
+
+## The Debate: Innovation or Gimmick?
+
+**The case for cristalino:** It offers a unique combination — the smoothness and reduced agave bite that barrel aging provides, with the visual appeal and mixability of a clear spirit. For consumers who find aged tequila too "whiskey-like" in color and presentation but find blanco too sharp, cristalino sits in a genuinely useful middle ground.
+
+**The case against:** The charcoal filtration that removes color also inevitably strips some of the flavor compounds that aging developed. Critics argue you're paying extra añejo prices for a product that has had some of its complexity deliberately removed. The process can also be seen as prioritizing appearance over substance — making aged tequila look unaged for aesthetic or marketing reasons.
+
+## What Does It Actually Taste Like?
+
+A well-made cristalino typically has:
+
+- **Smoother, rounder mouthfeel** than blanco — the barrel aging genuinely mellows the spirit
+- **Reduced agave intensity** compared to blanco — less of the raw, peppery agave bite
+- **Subtle vanilla and caramel** — some barrel-derived flavors survive the filtration, though they're muted compared to a standard añejo
+- **Clean, bright finish** — without the lingering oak tannins of a traditional aged expression
+
+It does NOT taste like a standard añejo in a clear bottle — the filtration meaningfully changes the flavor profile, not just the color.
+
+## Who Makes It?
+
+The category was essentially launched by Don Julio 70, an añejo cristalino released to commemorate the brand's 70th anniversary. Since then, virtually every major tequila brand has introduced a cristalino expression, including Clase Azul, Maestro Dobel, 1800, and Herradura.
+
+## How to Drink It
+
+Cristalino works well:
+
+- **Neat or on ice** — the smooth, rounded profile sips easily
+- **In cocktails** — it brings more depth than blanco to a [Margarita](/shop/bar-essentials/) without the color of añejo
+- **As a bridge** — for blanco drinkers curious about aged character without committing to the full oak-driven profile
+
+## The Bottom Line
+
+Cristalino is a legitimate subcategory that fills a real gap in the tequila spectrum, not a gimmick — but it is also not simply "añejo in a clear bottle." The filtration changes what you're drinking. Whether that trade-off appeals to you depends on what you value: if smoothness and visual clarity matter more than maximum barrel complexity, cristalino delivers. If you want the full depth that aging produces, stick with a standard añejo.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Tequila Education',
+    date: 'December 20, 2026',
+    isoDate: '2026-12-20',
+    readTime: '5 min read',
+    image: '/images/categories/tequila-mezcal.webp',
+    tags: ['Tequila', 'Cristalino', 'Spirits Guide', 'Tequila Education'],
+    faqs: [
+      { question: 'What is cristalino tequila?', answer: 'Cristalino is aged tequila (typically añejo or extra añejo) that has been charcoal-filtered to remove the color from barrel aging. The result is a clear spirit that retains some aged smoothness but has a different, lighter flavor profile than a standard añejo.' },
+      { question: 'Does cristalino tequila taste like añejo?', answer: 'Not exactly. The charcoal filtration that removes color also strips some barrel-derived flavor compounds. Cristalino is smoother than blanco and has subtle vanilla notes, but it lacks the full oak depth and tannin structure of a standard añejo.' },
+    ],
+  },
+  {
+    slug: 'wheated-vs-high-rye-bourbon',
+    title: 'Wheated vs High-Rye Bourbon: Two Mash Bill Philosophies',
+    excerpt: 'The secondary grain in bourbon — wheat or rye — fundamentally shapes its flavor. Here is how each mash bill style tastes and which brands use which.',
+    content: `
+Every [bourbon](/shop/bourbon-whiskey/) must be made from at least 51% corn, but the remaining grains in the mash bill — the **secondary grains** — shape the whiskey's character just as much as the corn does. The two dominant approaches are wheated bourbon (using wheat as the secondary grain) and high-rye bourbon (using rye), and they produce genuinely different drinking experiences.
+
+## What "Mash Bill" Means
+
+A bourbon mash bill is the recipe of grains used to make the whiskey. A typical mash bill contains three grains:
+
+1. **Corn** (51% minimum, usually 60-80%) — provides the base sweetness
+2. **A secondary grain** — either wheat or rye, which defines the bourbon's style
+3. **Malted barley** (usually 5-15%) — provides enzymes for fermentation
+
+The secondary grain is where the fork in the road happens.
+
+## Wheated Bourbon
+
+Wheated bourbon replaces rye with wheat as the secondary grain. Wheat is a softer, milder grain that produces a **smoother, rounder, sweeter** bourbon profile:
+
+- **Softer mouthfeel** — less bite and spice on the palate
+- **Sweeter flavor profile** — honey, caramel, butterscotch, and baked bread
+- **Longer, gentler finish** — warmth without the sharp spice kick
+- **Generally more approachable** for newer bourbon drinkers
+
+**Notable wheated bourbons:** Maker's Mark, W.L. Weller (all expressions), Pappy Van Winkle, Larceny, Rebel, Old Fitzgerald
+
+The Pappy Van Winkle phenomenon has made wheated bourbon the most sought-after style in the allocated bourbon market, though excellent wheated expressions exist at every price point.
+
+## High-Rye Bourbon
+
+High-rye bourbon uses a larger proportion of rye grain (typically 20-35%, though some push higher). Rye contributes a **bolder, spicier, more assertive** character:
+
+- **Spicy, peppery bite** — the defining characteristic
+- **More complex grain flavor** — rye adds herbal, almost minty or fruity notes
+- **Drier finish** — less lingering sweetness, more crispness
+- **Better cocktail backbone** — the spice cuts through mixers and stands up in an Old Fashioned
+
+**Notable high-rye bourbons:** Four Roses (both mash bills are rye-forward), Bulleit, Old Grand-Dad, Wild Turkey, Basil Hayden's, 1792
+
+For [rye whiskey](/shop/other-whiskey/) drinkers, high-rye bourbon is the natural bridge — it carries that spice character within bourbon's sweeter corn base.
+
+## Side-by-Side Comparison
+
+| | **Wheated** | **High-Rye** |
+|---|---|---|
+| **Key flavor** | Honey, caramel, soft bread | Pepper, spice, herbs |
+| **Mouthfeel** | Round, smooth, full | Crisp, sharp, drier |
+| **Finish** | Long, sweet, gentle | Spicy, clean, warming |
+| **Best neat** | Yes — smooth sipper | Yes — complex sipper |
+| **Best in cocktails** | Mint Julep, Whiskey Sour | Old Fashioned, Manhattan |
+| **Approachability** | Higher — softer entry point | Moderate — more assertive |
+
+## Which Should You Choose?
+
+**If you're new to bourbon:** Start wheated. The softer, sweeter profile is a gentler introduction to the category.
+
+**If you enjoy spice and complexity:** Go high-rye. The peppery bite and drier finish reward attention.
+
+**If you're a cocktail maker:** High-rye bourbon generally performs better in stirred cocktails (Old Fashioned, Manhattan) where spice provides backbone. Wheated bourbon shines in shaken cocktails (Whiskey Sour, Julep) where its sweetness complements citrus and sugar.
+
+**If you enjoy [Scotch](/shop/scotch-whisky/):** You'll often gravitate toward high-rye bourbon — the complexity and spice are more in line with Scotch's flavor expectations than the sweeter wheated profile.
+
+## The Bottom Line
+
+Neither style is better — they're different tools for different purposes. Understanding whether a bourbon is wheated or high-rye tells you more about what it will taste like than the brand name, the proof, or the age statement. It's the single most useful piece of mash bill information a bourbon drinker can learn.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Bourbon Education',
+    date: 'December 22, 2026',
+    isoDate: '2026-12-22',
+    readTime: '6 min read',
+    image: '/images/categories/bourbon-whiskey.webp',
+    tags: ['Bourbon', 'Whiskey Education', 'Mash Bill', 'Wheated Bourbon', 'Rye'],
+    faqs: [
+      { question: 'What is the difference between wheated and high-rye bourbon?', answer: 'Wheated bourbon uses wheat as the secondary grain, producing a softer, sweeter, smoother profile. High-rye bourbon uses rye, producing a spicier, more assertive, drier character. Both are made from at least 51% corn — the secondary grain is what changes the style.' },
+      { question: 'Is Maker\'s Mark a wheated bourbon?', answer: "Yes. Maker's Mark is one of the most well-known wheated bourbons. Its soft, smooth, honey-and-caramel character is a direct result of using wheat instead of rye in the mash bill." },
+      { question: 'Which bourbon style is better for an Old Fashioned?', answer: 'High-rye bourbon generally works better in an Old Fashioned because its spice and drier finish provide structure and backbone that hold up against the sugar and bitters. Wheated bourbon can taste too sweet in this format for some drinkers.' },
+    ],
+  },
+  {
+    slug: 'what-does-peated-mean-scotch',
+    title: 'What Does Peated Mean? Smoke in Scotch Explained',
+    excerpt: 'Peat smoke is Scotch whisky\'s most polarizing flavor. Here is where it comes from, how it is measured, and what different peat levels actually taste like.',
+    content: `
+Peat is the single most polarizing flavor in all of [Scotch](/shop/scotch-whisky/) whisky. Some drinkers love it immediately; others find it overwhelming on first encounter. Understanding what peat actually is and how it gets into whisky demystifies one of the most distinctive flavors in the spirits world.
+
+## What Is Peat?
+
+Peat is a dense, soil-like material formed from partially decomposed plant matter — heather, moss, grass, and other vegetation — that has accumulated over thousands of years in waterlogged, oxygen-poor conditions. Scotland has vast peat bogs, particularly in the Highlands and on Islay, where the material has been harvested and burned as fuel for centuries.
+
+## How Peat Gets Into Whisky
+
+The connection between peat and whisky happens during the **malting** process. To make whisky, barley must first be malted — soaked in water to begin germination, then dried with heat to stop the process. Traditionally, that heat came from burning peat.
+
+When peat burns, it produces thick, aromatic smoke containing **phenolic compounds** — the chemical molecules responsible for the smoky, medicinal, briny flavors associated with peated whisky. As the hot peat smoke passes through the damp barley, those phenol molecules adhere to the grain. The more peat smoke exposure, the more phenols absorbed, and the smokier the finished whisky.
+
+## Measuring Peat: PPM
+
+Peat intensity is measured in **PPM (phenol parts per million)** in the malted barley before distillation. The common ranges:
+
+- **Unpeated:** 0-5 PPM — most Speyside and Lowland malts
+- **Lightly peated:** 5-15 PPM — Highland Park, Springbank
+- **Medium peated:** 15-30 PPM — Talisker, Caol Ila
+- **Heavily peated:** 30-50 PPM — Laphroaig, Lagavulin, Ardbeg
+- **Extreme:** 50+ PPM — Octomore (the most heavily peated commercially available Scotch, reaching 300+ PPM in some releases), Bruichladdich's peated expressions
+
+Important caveat: PPM measures phenol concentration in the barley, not in the finished whisky. Distillation and aging both reduce the final phenol content significantly — a whisky made from 40 PPM barley doesn't have 40 PPM of phenols in the glass. PPM is a useful relative comparison (higher barley PPM = smokier finished whisky) but not an absolute measure of what you'll taste.
+
+## What Peat Actually Tastes Like
+
+Peated whisky is not just "smoky" — the flavor spectrum includes:
+
+- **Campfire smoke** — the most immediately recognizable note
+- **Iodine / medicinal** — the coastal, almost antiseptic character (especially Islay)
+- **Brine / seaweed** — maritime influence from coastal distilleries
+- **Ash / charcoal** — drier, more charred smoke notes
+- **Earthy / mossy** — the organic, soil-like character of the peat itself
+- **Sweet smoke** — some peated whiskies combine smoke with honey, vanilla, and fruit from the barrel
+
+Different distilleries and peat sources produce different smoke characters. Islay peat (coastal, marine-influenced) tastes different from Highland peat (heathery, earthy), which is part of why Laphroaig doesn't taste like Highland Park despite both being peated.
+
+## Best Entry Points for Peat Beginners
+
+If you're curious about peated whisky but worried about being overwhelmed:
+
+1. **Highland Park 12** — balanced between peat, heather honey, and sherry oak. The smoke is present but gentle.
+2. **Talisker 10** — maritime peat with black pepper spice. Medium intensity.
+3. **Johnnie Walker Black Label** — a [blended Scotch](/shop/scotch-whisky/) with restrained smokiness, an easy introduction.
+
+If those feel comfortable, graduate to Caol Ila 12 (smooth, medium peat), then Lagavulin 16 (rich, full peat), then Laphroaig or Ardbeg (intense, full-bore Islay peat).
+
+## The Bottom Line
+
+Peat is not a flaw or an acquired taste to be endured — it's a legitimate flavor that some palates genuinely prefer over unpeated whisky's fruit-and-oak profile. The key is finding the right intensity for your palate rather than starting at the extreme end and deciding you hate it.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Scotch Education',
+    date: 'December 24, 2026',
+    isoDate: '2026-12-24',
+    readTime: '6 min read',
+    image: '/images/categories/scotch-whisky.webp',
+    tags: ['Scotch', 'Whiskey Education', 'Peated Whisky', 'Islay', 'Spirits Guide'],
+    faqs: [
+      { question: 'What does PPM mean for peated whisky?', answer: 'PPM (phenol parts per million) measures the concentration of smoky phenol compounds in the malted barley before distillation. Higher PPM means smokier whisky. It ranges from 0-5 for unpeated malts to 50+ for heavily peated expressions like Octomore.' },
+      { question: 'What is the best peated Scotch for beginners?', answer: 'Highland Park 12 is widely recommended as a first peated Scotch — it balances gentle smoke with honey and sherry-oak sweetness. Talisker 10 (maritime, peppery smoke) and Johnnie Walker Black Label (restrained blend smokiness) are also good entry points.' },
+      { question: 'Why does Islay Scotch taste different from Highland peated Scotch?', answer: 'Different peat sources produce different smoke characters. Islay peat is coastal and marine-influenced, contributing iodine, brine, and seaweed notes. Highland peat tends to be more earthy and heathery. The distillery location, water source, and production methods also contribute to regional differences.' },
+    ],
+  },
+  {
+    slug: 'ice-in-cocktails-shape-size',
+    title: 'Ice in Cocktails: Why Shape and Size Actually Matter',
+    excerpt: 'Ice is not just a cooling agent — its shape, size, and clarity control dilution rate and change how a cocktail tastes from first sip to last.',
+    content: `
+Ice is the most overlooked ingredient in cocktails. Most home drinkers treat it as interchangeable — whatever comes out of the freezer tray goes into the glass. But ice shape, size, and quality directly control **dilution rate and temperature**, which determine how a cocktail's flavor evolves from the first sip to the last.
+
+## The Core Principle: Surface Area Controls Dilution
+
+All ice melts at the same rate per unit of surface area exposed to the liquid. The key variable is the **ratio of surface area to volume**:
+
+- **Small ice** (crushed, pebble) — high surface-area-to-volume ratio = fast melting = rapid dilution and cooling
+- **Large ice** (big cubes, spheres) — low surface-area-to-volume ratio = slow melting = gradual dilution and sustained cold
+
+This is not a minor difference. A cocktail served over crushed ice will dilute 3-4 times faster than the same cocktail served over a single large cube. The drink doesn't just get colder faster — it changes flavor as it dilutes, and the speed of that change is what you're controlling.
+
+## Ice Types and When to Use Each
+
+**Standard cubes (1" x 1"):** The all-purpose default. Adequate cooling and moderate dilution. Fine for most highballs and casual drinks.
+
+**Large cubes (2" x 2"):** Slow dilution, sustained cold. Ideal for spirit-forward cocktails — [Old Fashioneds](/shop/bourbon-whiskey/), Negronis, neat pours on the rocks — where you want the drink to stay cold and concentrated over 15-20 minutes of sipping.
+
+**Ice spheres:** Same principle as large cubes but slightly less surface area for the same volume (a sphere is the shape with the lowest surface-area-to-volume ratio). Primarily aesthetic, with a marginal dilution advantage over cubes.
+
+**Crushed ice:** Maximum surface area, rapid dilution and cooling. Essential for Juleps, Swizzles, Cobblers, and tiki drinks — cocktails specifically designed around the rapid dilution that crushed ice provides. These drinks are mixed "drier" (less dilution during shaking) because the ice will add water as you drink.
+
+**Collins spears (long, narrow):** Sized to fit tall glasses. The vertical format melts more slowly than the same volume of standard cubes because the ice sits partly above the liquid line. Good for [gin](/shop/artisanal-gin/) and tonics, highballs, and any tall drink.
+
+## Why Clarity Matters (And Why It's Not Just Aesthetic)
+
+Clear ice isn't just about looking professional. Standard home freezer ice freezes from all directions simultaneously, trapping air bubbles and impurities in the center. These trapped air pockets create structural weaknesses that cause the ice to crack and splinter when liquid hits it — which dramatically increases the exposed surface area and accelerates dilution.
+
+Directionally frozen clear ice (frozen from one direction, pushing air and impurities to one end) is denser, structurally stronger, and melts more slowly and predictably. The visual clarity is a side effect of better ice, not the reason for making it.
+
+## Home Ice Tips
+
+You don't need expensive equipment to improve your cocktail ice:
+
+- **Large silicone molds** — $10-15 for 2" cube molds that immediately upgrade any rocks drink
+- **Insulated cooler method** — fill a small cooler with water and freeze it open-top in your freezer. The water freezes from the top down (directional freezing), producing a block of clear ice. Cut it to size.
+- **Boiled water** — boiling water before freezing removes dissolved gases, reducing (but not eliminating) cloudiness
+- **Keep ice covered** — uncovered ice absorbs freezer odors. Use sealed containers or bags.
+
+## The Practical Takeaway
+
+Match ice to the drink: large and slow for spirit-forward sippers, crushed and fast for juleps and swizzles, standard for everything in between. Getting the ice right for a cocktail's intended format matters more than upgrading any other [bar tool](/shop/bar-essentials/) or ingredient — it's the cheapest improvement with the biggest impact.
+    `,
+    author: 'The Aged & Amber Spirits Team',
+    category: 'Bar Essentials Education',
+    date: 'December 27, 2026',
+    isoDate: '2026-12-27',
+    readTime: '6 min read',
+    image: '/images/categories/bar-essentials.webp',
+    tags: ['Bar Essentials', 'Cocktails', 'Ice', 'Home Bar', 'Mixology'],
+    faqs: [
+      { question: 'Why does ice shape matter in cocktails?', answer: 'Ice shape controls the ratio of surface area to volume, which determines how fast it melts. Small or crushed ice melts fast (rapid dilution), while large cubes or spheres melt slowly (gradual dilution). This directly affects how a cocktail\'s flavor changes from first sip to last.' },
+      { question: 'Is clear ice better than cloudy ice?', answer: 'Yes, functionally. Clear ice is denser and structurally stronger because it was frozen directionally, pushing out air bubbles. It melts more slowly and predictably than cloudy ice, which contains trapped air pockets that cause cracking and faster dilution.' },
+      { question: 'What is the best ice for an Old Fashioned?', answer: 'A single large cube (2 inches) or ice sphere. The low surface-area-to-volume ratio provides slow, gradual dilution that keeps the drink cold and concentrated over 15-20 minutes of sipping, which is exactly what a spirit-forward cocktail needs.' },
+    ],
+  },
+
 ];
