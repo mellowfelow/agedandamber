@@ -1480,6 +1480,10 @@ When you sip a sherry-finished [single malt](/shop/scotch-whisky/) or a port-woo
     readTime: '6 min read',
     image: '/images/categories/bourbon-whiskey.webp',
     tags: ['Whiskey Education', 'Cask Finish', 'Oak Aging', 'Bourbon'],
+    faqs: [
+      { question: 'What is a cask finish in whiskey?', answer: 'A cask finish means the whiskey was aged in one type of barrel, then transferred to a different barrel (such as port, sherry, or French oak) for a secondary maturation period that adds complexity and new flavor layers.' },
+      { question: 'How long does a cask finish typically last?', answer: 'Most cask finishes last between 3 months and 2 years, though some distillers experiment with shorter or longer finishing periods depending on the desired flavor profile.' },
+    ],
   },
   {
     slug: 'the-art-of-small-batch-blending',
@@ -1509,6 +1513,10 @@ Many of the [bourbon](/shop/bourbon-whiskey/) bottlings we carry are released at
     readTime: '5 min read',
     image: '/images/categories/bourbon-whiskey.webp',
     tags: ['Small Batch', 'Distilling', 'Tasting Guide', 'Napa Valley'],
+    faqs: [
+      { question: 'What does small batch mean in bourbon?', answer: 'There is no legal definition for "small batch" in bourbon. It generally means the whiskey was blended from a relatively small number of barrels selected by the master distiller, but the exact number varies widely between producers.' },
+      { question: 'Is small batch better than single barrel?', answer: 'Neither is inherently better. Single barrel whiskeys showcase the unique character of one barrel, while small batch blends aim for a balanced, consistent flavor profile by combining select barrels. It comes down to personal preference.' },
+    ],
   },
   {
     slug: 'cask-strength-vs-bottled-in-bond',
@@ -1542,6 +1550,10 @@ At Aged & Amber, we respect both traditions, offering cask-strength [single barr
     readTime: '4 min read',
     image: '/images/categories/bourbon-whiskey.webp',
     tags: ['High Proof', 'Cask Strength', 'Spirits Guide', 'Bourbon'],
+    faqs: [
+      { question: 'What is cask strength whiskey?', answer: 'Cask strength (or barrel proof) whiskey is bottled directly from the barrel without adding water to lower the proof. It is typically higher in alcohol content, often between 55-65% ABV, and delivers a more intense flavor experience.' },
+      { question: 'What does Bottled-in-Bond mean?', answer: 'Bottled-in-Bond is a U.S. legal designation requiring the whiskey to be the product of one distillation season, one distillery, aged at least 4 years in a federally bonded warehouse, and bottled at exactly 100 proof (50% ABV).' },
+    ],
   },
   {
     slug: 'types-of-whiskey',
